@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article below."
+title: "Which Code Where? Exact Per-Layer ECC Allocation for Quantized DNNs Under a Check-Bit Budget"
+type: software
+license: MIT
+authors:
+  - family-names: Al-Obaidi
+    given-names: Abdullah Thair
+  - family-names: Singh
+    given-names: Mandeep Jit
+  - family-names: Ibrahim
+    given-names: Mohd Faisal
+  - family-names: Abboud
+    given-names: Ali J.
+  - family-names: Aljeroudi
+    given-names: Yazan
+    orcid: "https://orcid.org/0000-0002-4894-6001"

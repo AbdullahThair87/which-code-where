@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "eccmarl"
+version = "1.0.0"
+description = "Budget-aware selective SECDED protection of quantized DNNs with cooperative multi-agent RL"
+requires-python = ">=3.9"
+dependencies = ["torch>=2.1", "torchvision>=0.16", "numpy>=1.24", "scipy>=1.10", "matplotlib>=3.7"]
+
+[tool.setuptools.packages.find]
+include = ["eccmarl*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
