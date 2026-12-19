@@ -9,8 +9,9 @@ injection gives every (layer, option) pair a signed value; the resulting
 multiple-choice knapsack problem is solved exactly by dynamic programming over
 Pareto fronts and refined by a short evaluation-in-the-loop local search.
 
-The trained networks, all per-seed results and the decoder-sensitivity runs are
-deposited at Zenodo (DOI 10.5281/zenodo.24759491).
+The network checkpoints are deposited at Zenodo
+(DOI [10.5281/zenodo.24902510](https://doi.org/10.5281/zenodo.24902510)); the
+per-seed results are in `results/`.
 
 ## Extended experiments
 
