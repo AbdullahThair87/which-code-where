@@ -1,0 +1,320 @@
+GPU: NVIDIA GeForce RTX 3090
+[notice] To update, run: python -m pip install --upgrade pip
+Fetching 1 files:   0%|          | 0/1 [00:00<?, ?it/s]Exception ignored in: <function BaseFileLock.__del__ at 0x76d5a9764d60>
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.11/dist-packages/filelock/_api.py", line 317, in __del__
+    self.release(force=True)
+  File "/usr/local/lib/python3.11/dist-packages/filelock/_api.py", line 280, in release
+    if self.is_locked:
+       ^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/dist-packages/filelock/_api.py", line 190, in is_locked
+    return self._context.lock_file_fd is not None
+           ^^^^^^^^^^^^^
+AttributeError: 'UnixFileLock' object has no attribute '_context'
+Exception ignored in: <function BaseFileLock.__del__ at 0x76d5a9764d60>
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.11/dist-packages/filelock/_api.py", line 317, in __del__
+    self.release(force=True)
+  File "/usr/local/lib/python3.11/dist-packages/filelock/_api.py", line 280, in release
+    if self.is_locked:
+       ^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/dist-packages/filelock/_api.py", line 190, in is_locked
+    return self._context.lock_file_fd is not None
+           ^^^^^^^^^^^^^
+AttributeError: 'UnixFileLock' object has no attribute '_context'
+Exception ignored in: <function BaseFileLock.__del__ at 0x76d5a9764d60>
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.11/dist-packages/filelock/_api.py", line 317, in __del__
+    self.release(force=True)
+  File "/usr/local/lib/python3.11/dist-packages/filelock/_api.py", line 280, in release
+    if self.is_locked:
+       ^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/dist-packages/filelock/_api.py", line 190, in is_locked
+    return self._context.lock_file_fd is not None
+           ^^^^^^^^^^^^^
+AttributeError: 'UnixFileLock' object has no attribute '_context'
+Fetching 1 files: 100%|██████████| 1/1 [00:07<00:00,  7.86s/it]Fetching 1 files: 100%|██████████| 1/1 [00:07<00:00,  7.86s/it]
+/workspace/repo/scripts/rev3_data.py:40: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at ../torch/csrc/utils/tensor_numpy.cpp:206.)
+  x = torch.from_numpy(a).permute(2, 0, 1).float().div(255.0)    # == ToTensor
+wrote data/splits_cifar100_test_half.pt (10000, 3, 32, 32)
+P0 = {'search': 0.7720000147819519, 'selection': 0.7599999904632568, 'heldout': 0.765999972820282}; reference P0 = n/a
+[study mobilenetv2 iid_hsiao_keep:3e-3 seed=0] start
+  uniform[none] -        f=None  bits=0.000 acc=42.13 q=0
+  uniform[parity] -        f=None  bits=0.125 acc=42.13 q=0
+  uniform[secded] -        f=None  bits=1.000 acc=72.02 q=0
+  uniform[secded_il4] -        f=None  bits=1.000 acc=72.22 q=0
+  uniform[dected] -        f=None  bits=1.875 acc=76.09 q=0
+  uniform[dected_il4] -        f=None  bits=1.875 acc=75.86 q=0
+  value table codes+il: 638 probes, 746s
+  mckp         codes+il f=0.25  bits=0.250 acc=70.66 q=638
+  mckp         codes+il f=0.5   bits=0.500 acc=73.14 q=638
+  mckp         codes+il f=1.0   bits=0.999 acc=74.62 q=638
+remote: 
+remote: Create a pull request for 'r/rev4-mnv2-hsiao' on GitHub by visiting:        
+remote:      https://github.com/yazanjer/paper-eccmarl-tbd-abdallah/pull/new/r/rev4-mnv2-hsiao        
+remote: 
+[2026-12-18 16:35:52] pushed (running)
+  mckp_refine  codes+il f=1.0   bits=0.996 acc=74.61 q=738
+  mckp_refine_guard codes+il f=1.0   bits=0.996 acc=74.61 q=738
+  mckp         codes+il f=1.5   bits=1.496 acc=74.72 q=638
+  mckp         codes+il f=2.0   bits=1.660 acc=74.75 q=638
+  value table codes: 320 probes, 1110s
+  mckp         codes    f=0.25  bits=0.250 acc=71.38 q=320
+  rank         codes    f=0.25  bits=0.249 acc=68.90 q=320
+  mckp         codes    f=0.5   bits=0.498 acc=73.74 q=320
+  rank         codes    f=0.5   bits=0.495 acc=71.21 q=320
+  mckp         codes    f=1.0   bits=0.979 acc=75.26 q=320
+  mckp_refine  codes    f=1.0   bits=0.993 acc=75.39 q=420
+  mckp_refine_guard codes    f=1.0   bits=0.993 acc=75.39 q=420
+  rank         codes    f=1.0   bits=0.784 acc=71.58 q=320
+  mckp         codes    f=1.5   bits=1.228 acc=75.48 q=320
+  rank         codes    f=1.5   bits=0.784 acc=71.58 q=320
+  mckp         codes    f=2.0   bits=1.228 acc=75.48 q=320
+  rank         codes    f=2.0   bits=0.784 acc=71.58 q=320
+[study mobilenetv2 iid_hsiao_keep:3e-3 seed=0] done in 1302s
+[study mobilenetv2 iid_hsiao_keep:3e-3 seed=1] start
+  uniform[none] -        f=None  bits=0.000 acc=42.13 q=0
+  uniform[parity] -        f=None  bits=0.125 acc=42.13 q=0
+  uniform[secded] -        f=None  bits=1.000 acc=72.02 q=0
+  uniform[secded_il4] -        f=None  bits=1.000 acc=72.22 q=0
+  uniform[dected] -        f=None  bits=1.875 acc=76.09 q=0
+  uniform[dected_il4] -        f=None  bits=1.875 acc=75.86 q=0
+[2026-12-18 16:50:53] pushed (running)
+  value table codes+il: 638 probes, 719s
+  mckp         codes+il f=0.25  bits=0.250 acc=68.98 q=638
+  mckp         codes+il f=0.5   bits=0.500 acc=71.15 q=638
+  mckp         codes+il f=1.0   bits=0.999 acc=72.74 q=638
+  mckp_refine  codes+il f=1.0   bits=0.999 acc=74.94 q=738
+  mckp_refine_guard codes+il f=1.0   bits=0.999 acc=74.94 q=738
+  mckp         codes+il f=1.5   bits=1.375 acc=72.96 q=638
+  mckp         codes+il f=2.0   bits=1.375 acc=72.96 q=638
+  value table codes: 320 probes, 1068s
+  mckp         codes    f=0.25  bits=0.250 acc=71.64 q=320
+  rank         codes    f=0.25  bits=0.246 acc=69.15 q=320
+  mckp         codes    f=0.5   bits=0.497 acc=74.02 q=320
+  rank         codes    f=0.5   bits=0.492 acc=71.41 q=320
+  mckp         codes    f=1.0   bits=0.993 acc=75.57 q=320
+  mckp_refine  codes    f=1.0   bits=0.996 acc=75.50 q=420
+  mckp_refine_guard codes    f=1.0   bits=0.996 acc=75.50 q=420
+  rank         codes    f=1.0   bits=0.968 acc=71.85 q=320
+  mckp         codes    f=1.5   bits=1.435 acc=75.69 q=320
+  rank         codes    f=1.5   bits=0.968 acc=71.85 q=320
+  mckp         codes    f=2.0   bits=1.435 acc=75.69 q=320
+  rank         codes    f=2.0   bits=0.968 acc=71.85 q=320
+[study mobilenetv2 iid_hsiao_keep:3e-3 seed=1] done in 1264s
+[study mobilenetv2 iid_hsiao_keep:3e-3 seed=2] start
+  uniform[none] -        f=None  bits=0.000 acc=42.13 q=0
+  uniform[parity] -        f=None  bits=0.125 acc=42.13 q=0
+  uniform[secded] -        f=None  bits=1.000 acc=72.02 q=0
+  uniform[secded_il4] -        f=None  bits=1.000 acc=72.22 q=0
+  uniform[dected] -        f=None  bits=1.875 acc=76.09 q=0
+  uniform[dected_il4] -        f=None  bits=1.875 acc=75.86 q=0
+[2026-12-18 17:05:55] pushed (running)
+  value table codes+il: 638 probes, 708s
+  mckp         codes+il f=0.25  bits=0.250 acc=68.01 q=638
+  mckp         codes+il f=0.5   bits=0.500 acc=71.39 q=638
+  mckp         codes+il f=1.0   bits=0.980 acc=72.25 q=638
+  mckp_refine  codes+il f=1.0   bits=0.989 acc=72.34 q=738
+  mckp_refine_guard codes+il f=1.0   bits=0.989 acc=72.34 q=738
+  mckp         codes+il f=1.5   bits=1.493 acc=72.65 q=638
+  mckp         codes+il f=2.0   bits=1.514 acc=72.73 q=638
+[2026-12-18 17:20:56] pushed (running)
+  value table codes: 320 probes, 1064s
+  mckp         codes    f=0.25  bits=0.250 acc=71.51 q=320
+  rank         codes    f=0.25  bits=0.241 acc=68.66 q=320
+  mckp         codes    f=0.5   bits=0.499 acc=73.94 q=320
+  rank         codes    f=0.5   bits=0.498 acc=71.09 q=320
+  mckp         codes    f=1.0   bits=0.998 acc=75.57 q=320
+  mckp_refine  codes    f=1.0   bits=0.994 acc=75.56 q=420
+  mckp_refine_guard codes    f=1.0   bits=0.994 acc=75.56 q=420
+  rank         codes    f=1.0   bits=0.953 acc=71.52 q=320
+  mckp         codes    f=1.5   bits=1.455 acc=75.77 q=320
+  rank         codes    f=1.5   bits=0.953 acc=71.52 q=320
+  mckp         codes    f=2.0   bits=1.455 acc=75.77 q=320
+  rank         codes    f=2.0   bits=0.953 acc=71.52 q=320
+[study mobilenetv2 iid_hsiao_keep:3e-3 seed=2] done in 1245s
+[study mobilenetv2 burst0.30_hsiao_keep:3e-3 seed=0] start
+  uniform[none] -        f=None  bits=0.000 acc=49.34 q=0
+  uniform[parity] -        f=None  bits=0.125 acc=49.34 q=0
+  uniform[secded] -        f=None  bits=1.000 acc=59.25 q=0
+  uniform[secded_il4] -        f=None  bits=1.000 acc=73.32 q=0
+  uniform[dected] -        f=None  bits=1.875 acc=69.60 q=0
+  uniform[dected_il4] -        f=None  bits=1.875 acc=76.04 q=0
+[2026-12-18 17:35:57] pushed (running)
+  value table codes+il: 638 probes, 820s
+  mckp         codes+il f=0.25  bits=0.250 acc=71.85 q=638
+  mckp         codes+il f=0.5   bits=0.498 acc=73.39 q=638
+  mckp         codes+il f=1.0   bits=0.994 acc=74.85 q=638
+  mckp_refine  codes+il f=1.0   bits=0.994 acc=75.02 q=738
+  mckp_refine_guard codes+il f=1.0   bits=0.994 acc=75.02 q=738
+  mckp         codes+il f=1.5   bits=1.495 acc=75.05 q=638
+  mckp         codes+il f=2.0   bits=1.495 acc=75.05 q=638
+  value table codes: 320 probes, 1219s
+  mckp         codes    f=0.25  bits=0.250 acc=65.26 q=320
+  rank         codes    f=0.25  bits=0.249 acc=57.89 q=320
+  mckp         codes    f=0.5   bits=0.499 acc=66.97 q=320
+  rank         codes    f=0.5   bits=0.485 acc=58.79 q=320
+  mckp         codes    f=1.0   bits=1.000 acc=68.36 q=320
+  mckp_refine  codes    f=1.0   bits=0.991 acc=68.76 q=420
+  mckp_refine_guard codes    f=1.0   bits=0.991 acc=68.76 q=420
+  rank         codes    f=1.0   bits=0.982 acc=59.25 q=320
+  mckp         codes    f=1.5   bits=1.475 acc=68.66 q=320
+  rank         codes    f=1.5   bits=0.982 acc=59.25 q=320
+  mckp         codes    f=2.0   bits=1.524 acc=68.68 q=320
+  rank         codes    f=2.0   bits=0.982 acc=59.25 q=320
+[study mobilenetv2 burst0.30_hsiao_keep:3e-3 seed=0] done in 1435s
+[study mobilenetv2 burst0.30_hsiao_keep:3e-3 seed=1] start
+  uniform[none] -        f=None  bits=0.000 acc=49.34 q=0
+  uniform[parity] -        f=None  bits=0.125 acc=49.34 q=0
+  uniform[secded] -        f=None  bits=1.000 acc=59.25 q=0
+  uniform[secded_il4] -        f=None  bits=1.000 acc=73.32 q=0
+  uniform[dected] -        f=None  bits=1.875 acc=69.60 q=0
+  uniform[dected_il4] -        f=None  bits=1.875 acc=76.04 q=0
+[2026-12-18 17:50:58] pushed (running)
+  value table codes+il: 638 probes, 787s
+  mckp         codes+il f=0.25  bits=0.250 acc=72.39 q=638
+  mckp         codes+il f=0.5   bits=0.499 acc=74.01 q=638
+  mckp         codes+il f=1.0   bits=0.999 acc=74.94 q=638
+  mckp_refine  codes+il f=1.0   bits=0.999 acc=74.94 q=738
+  mckp_refine_guard codes+il f=1.0   bits=0.999 acc=74.94 q=738
+  mckp         codes+il f=1.5   bits=1.485 acc=75.68 q=638
+  mckp         codes+il f=2.0   bits=1.622 acc=75.72 q=638
+[2026-12-18 18:06:00] pushed (running)
+  value table codes: 320 probes, 1189s
+  mckp         codes    f=0.25  bits=0.250 acc=65.58 q=320
+  rank         codes    f=0.25  bits=0.240 acc=57.48 q=320
+  mckp         codes    f=0.5   bits=0.499 acc=67.18 q=320
+  rank         codes    f=0.5   bits=0.487 acc=58.66 q=320
+  mckp         codes    f=1.0   bits=1.000 acc=68.84 q=320
+  mckp_refine  codes    f=1.0   bits=1.000 acc=68.84 q=420
+  mckp_refine_guard codes    f=1.0   bits=1.000 acc=68.84 q=420
+  rank         codes    f=1.0   bits=0.807 acc=58.81 q=320
+  mckp         codes    f=1.5   bits=1.277 acc=68.96 q=320
+  rank         codes    f=1.5   bits=0.807 acc=58.81 q=320
+  mckp         codes    f=2.0   bits=1.608 acc=68.98 q=320
+  rank         codes    f=2.0   bits=0.807 acc=58.81 q=320
+[study mobilenetv2 burst0.30_hsiao_keep:3e-3 seed=1] done in 1399s
+[study mobilenetv2 burst0.30_hsiao_keep:3e-3 seed=2] start
+  uniform[none] -        f=None  bits=0.000 acc=49.34 q=0
+  uniform[parity] -        f=None  bits=0.125 acc=49.34 q=0
+  uniform[secded] -        f=None  bits=1.000 acc=59.25 q=0
+  uniform[secded_il4] -        f=None  bits=1.000 acc=73.32 q=0
+  uniform[dected] -        f=None  bits=1.875 acc=69.60 q=0
+  uniform[dected_il4] -        f=None  bits=1.875 acc=76.04 q=0
+[2026-12-18 18:21:02] pushed (running)
+  value table codes+il: 638 probes, 808s
+  mckp         codes+il f=0.25  bits=0.250 acc=71.19 q=638
+  mckp         codes+il f=0.5   bits=0.500 acc=73.03 q=638
+  mckp         codes+il f=1.0   bits=0.999 acc=74.17 q=638
+  mckp_refine  codes+il f=1.0   bits=1.000 acc=74.13 q=738
+  mckp_refine_guard codes+il f=1.0   bits=1.000 acc=74.13 q=738
+  mckp         codes+il f=1.5   bits=1.324 acc=74.32 q=638
+  mckp         codes+il f=2.0   bits=1.324 acc=74.32 q=638
+  value table codes: 320 probes, 1209s
+  mckp         codes    f=0.25  bits=0.249 acc=65.08 q=320
+  rank         codes    f=0.25  bits=0.247 acc=57.71 q=320
+  mckp         codes    f=0.5   bits=0.499 acc=66.51 q=320
+  rank         codes    f=0.5   bits=0.491 acc=58.89 q=320
+  mckp         codes    f=1.0   bits=0.985 acc=68.02 q=320
+[2026-12-18 18:36:03] pushed (running)
+  mckp_refine  codes    f=1.0   bits=0.985 acc=68.02 q=420
+  mckp_refine_guard codes    f=1.0   bits=0.985 acc=68.02 q=420
+  rank         codes    f=1.0   bits=0.876 acc=59.11 q=320
+  mckp         codes    f=1.5   bits=1.490 acc=68.16 q=320
+  rank         codes    f=1.5   bits=0.876 acc=59.11 q=320
+  mckp         codes    f=2.0   bits=1.534 acc=68.23 q=320
+  rank         codes    f=2.0   bits=0.876 acc=59.11 q=320
+[study mobilenetv2 burst0.30_hsiao_keep:3e-3 seed=2] done in 1424s
+[study mobilenetv2 burst0.60_hsiao_keep:3e-3 seed=0] start
+  uniform[none] -        f=None  bits=0.000 acc=53.38 q=0
+  uniform[parity] -        f=None  bits=0.125 acc=53.38 q=0
+  uniform[secded] -        f=None  bits=1.000 acc=58.12 q=0
+  uniform[secded_il4] -        f=None  bits=1.000 acc=72.68 q=0
+  uniform[dected] -        f=None  bits=1.875 acc=68.04 q=0
+  uniform[dected_il4] -        f=None  bits=1.875 acc=76.43 q=0
+  value table codes+il: 638 probes, 839s
+  mckp         codes+il f=0.25  bits=0.250 acc=72.35 q=638
+  mckp         codes+il f=0.5   bits=0.500 acc=73.97 q=638
+  mckp         codes+il f=1.0   bits=0.998 acc=75.14 q=638
+[2026-12-18 18:51:04] pushed (running)
+  mckp_refine  codes+il f=1.0   bits=1.000 acc=75.21 q=738
+  mckp_refine_guard codes+il f=1.0   bits=1.000 acc=75.21 q=738
+  mckp         codes+il f=1.5   bits=1.494 acc=75.61 q=638
+  mckp         codes+il f=2.0   bits=1.494 acc=75.61 q=638
+  value table codes: 320 probes, 1252s
+  mckp         codes    f=0.25  bits=0.249 acc=63.51 q=320
+  rank         codes    f=0.25  bits=0.246 acc=57.06 q=320
+  mckp         codes    f=0.5   bits=0.498 acc=65.10 q=320
+  rank         codes    f=0.5   bits=0.492 acc=57.92 q=320
+  mckp         codes    f=1.0   bits=0.998 acc=66.22 q=320
+  mckp_refine  codes    f=1.0   bits=0.998 acc=66.22 q=420
+  mckp_refine_guard codes    f=1.0   bits=0.998 acc=66.22 q=420
+  rank         codes    f=1.0   bits=1.000 acc=58.12 q=320
+  mckp         codes    f=1.5   bits=1.479 acc=66.46 q=320
+  rank         codes    f=1.5   bits=1.000 acc=58.12 q=320
+  mckp         codes    f=2.0   bits=1.537 acc=66.56 q=320
+  rank         codes    f=2.0   bits=1.000 acc=58.12 q=320
+[study mobilenetv2 burst0.60_hsiao_keep:3e-3 seed=0] done in 1458s
+[study mobilenetv2 burst0.60_hsiao_keep:3e-3 seed=1] start
+  uniform[none] -        f=None  bits=0.000 acc=53.38 q=0
+  uniform[parity] -        f=None  bits=0.125 acc=53.38 q=0
+  uniform[secded] -        f=None  bits=1.000 acc=58.12 q=0
+  uniform[secded_il4] -        f=None  bits=1.000 acc=72.68 q=0
+  uniform[dected] -        f=None  bits=1.875 acc=68.04 q=0
+  uniform[dected_il4] -        f=None  bits=1.875 acc=76.43 q=0
+[2026-12-18 19:06:06] pushed (running)
+  value table codes+il: 638 probes, 793s
+  mckp         codes+il f=0.25  bits=0.250 acc=72.94 q=638
+  mckp         codes+il f=0.5   bits=0.500 acc=74.66 q=638
+  mckp         codes+il f=1.0   bits=0.999 acc=75.80 q=638
+  mckp_refine  codes+il f=1.0   bits=0.991 acc=75.76 q=738
+  mckp_refine_guard codes+il f=1.0   bits=0.991 acc=75.76 q=738
+  mckp         codes+il f=1.5   bits=1.500 acc=75.95 q=638
+  mckp         codes+il f=2.0   bits=1.695 acc=75.98 q=638
+  value table codes: 320 probes, 1194s
+  mckp         codes    f=0.25  bits=0.250 acc=64.90 q=320
+  rank         codes    f=0.25  bits=0.247 acc=56.47 q=320
+[2026-12-18 19:21:07] pushed (running)
+  mckp         codes    f=0.5   bits=0.500 acc=66.19 q=320
+  rank         codes    f=0.5   bits=0.496 acc=57.42 q=320
+  mckp         codes    f=1.0   bits=0.993 acc=67.33 q=320
+  mckp_refine  codes    f=1.0   bits=0.993 acc=67.33 q=420
+  mckp_refine_guard codes    f=1.0   bits=0.993 acc=67.33 q=420
+  rank         codes    f=1.0   bits=0.708 acc=57.56 q=320
+  mckp         codes    f=1.5   bits=1.488 acc=67.56 q=320
+  rank         codes    f=1.5   bits=0.708 acc=57.56 q=320
+  mckp         codes    f=2.0   bits=1.567 acc=67.57 q=320
+  rank         codes    f=2.0   bits=0.708 acc=57.56 q=320
+[study mobilenetv2 burst0.60_hsiao_keep:3e-3 seed=1] done in 1398s
+[study mobilenetv2 burst0.60_hsiao_keep:3e-3 seed=2] start
+  uniform[none] -        f=None  bits=0.000 acc=53.38 q=0
+  uniform[parity] -        f=None  bits=0.125 acc=53.38 q=0
+  uniform[secded] -        f=None  bits=1.000 acc=58.12 q=0
+  uniform[secded_il4] -        f=None  bits=1.000 acc=72.68 q=0
+  uniform[dected] -        f=None  bits=1.875 acc=68.04 q=0
+  uniform[dected_il4] -        f=None  bits=1.875 acc=76.43 q=0
+[2026-12-18 19:36:08] pushed (running)
+  value table codes+il: 638 probes, 791s
+  mckp         codes+il f=0.25  bits=0.249 acc=71.88 q=638
+  mckp         codes+il f=0.5   bits=0.500 acc=73.69 q=638
+  mckp         codes+il f=1.0   bits=0.999 acc=74.69 q=638
+  mckp_refine  codes+il f=1.0   bits=0.999 acc=74.73 q=738
+  mckp_refine_guard codes+il f=1.0   bits=0.999 acc=74.73 q=738
+  mckp         codes+il f=1.5   bits=1.412 acc=75.09 q=638
+  mckp         codes+il f=2.0   bits=1.589 acc=75.11 q=638
+  value table codes: 320 probes, 1197s
+  mckp         codes    f=0.25  bits=0.249 acc=64.85 q=320
+  rank         codes    f=0.25  bits=0.247 acc=56.81 q=320
+  mckp         codes    f=0.5   bits=0.499 acc=66.11 q=320
+  rank         codes    f=0.5   bits=0.494 acc=57.39 q=320
+  mckp         codes    f=1.0   bits=0.995 acc=67.14 q=320
+  mckp_refine  codes    f=1.0   bits=0.995 acc=67.14 q=420
+  mckp_refine_guard codes    f=1.0   bits=0.995 acc=67.14 q=420
+  rank         codes    f=1.0   bits=0.748 acc=57.47 q=320
+  mckp         codes    f=1.5   bits=1.476 acc=67.47 q=320
+  rank         codes    f=1.5   bits=0.748 acc=57.47 q=320
+  mckp         codes    f=2.0   bits=1.476 acc=67.47 q=320
+  rank         codes    f=2.0   bits=0.748 acc=57.47 q=320
+[study mobilenetv2 burst0.60_hsiao_keep:3e-3 seed=2] done in 1395s
+total 12321s
+[2026-12-18 19:47:27] pushed (after study rc=0)

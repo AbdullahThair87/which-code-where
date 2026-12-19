@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this code, please cite the article below."
-title: "Which Code Where? Exact Per-Layer ECC Allocation for Quantized DNNs Under a Check-Bit Budget"
+title: "Which Code Where? Per-Layer Error-Correcting-Code Allocation for Quantized Neural Network Weight Memories Under Measured Multi-Bit Upsets"
 type: software
 license: MIT
 authors:

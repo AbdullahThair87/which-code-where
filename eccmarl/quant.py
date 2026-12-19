@@ -104,8 +104,16 @@ def _fused_basicblock_forward(self, x):
     return torch.relu(out + identity)
 
 
+def _fused_bottleneck_forward(self, x):
+    identity = x
+    out = self.conv3(self.conv2(self.conv1(x)))
+    if self.downsample is not None:
+        identity = self.downsample(x)
+    return torch.relu(out + identity)       # shared nn.ReLU, see BasicBlock above
+
+
 def _fuse_resnet(model: nn.Module) -> None:
-    from torchvision.models.resnet import BasicBlock
+    from torchvision.models.resnet import BasicBlock, Bottleneck
     from torch.ao.quantization import fuse_modules
 
     # NOTE: the stem conv1/bn1 is deliberately NOT folded — the original
@@ -118,6 +126,15 @@ def _fuse_resnet(model: nn.Module) -> None:
             if module.downsample is not None:
                 fuse_modules(module.downsample, [["0", "1"]], inplace=True)
             module.forward = types.MethodType(_fused_basicblock_forward, module)
+        elif isinstance(module, Bottleneck):
+            # ImageNet ResNet-50: fold every BN of the bottleneck; the stem stays
+            # float as for ResNet-18 (see note above)
+            fuse_modules(module, [["conv1", "bn1", "relu"], ["conv2", "bn2"], ["conv3", "bn3"]],
+                         inplace=True)
+            module.conv2 = nn.Sequential(module.conv2, nn.ReLU())
+            if module.downsample is not None:
+                fuse_modules(module.downsample, [["0", "1"]], inplace=True)
+            module.forward = types.MethodType(_fused_bottleneck_forward, module)
 
 
 def _fuse_sequential_conv_bn_relu(seq: nn.Sequential) -> None:

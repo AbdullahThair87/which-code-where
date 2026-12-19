@@ -1,0 +1,2 @@
+name, utilization.gpu [%], memory.used [MiB]
+NVIDIA GeForce RTX 3090, 0 %, 2 MiB

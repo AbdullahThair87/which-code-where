@@ -1,7 +1,6 @@
 # Which Code Where? — per-layer ECC allocation for quantized DNNs
 
-Code and analysis scripts for the article *"Which Code Where? Exact Per-Layer ECC
-Allocation for Quantized DNNs Under a Check-Bit Budget"* (Abdullah Thair Al-Obaidi, Mandeep Jit Singh, Mohd Faisal Ibrahim, Ali J. Abboud, Yazan Aljeroudi).
+Code and analysis scripts for the article *"Which Code Where? Per-Layer Error-Correcting-Code Allocation for Quantized Neural Network Weight Memories Under Measured Multi-Bit Upsets"* (Abdullah Thair Al-Obaidi, Mandeep Jit Singh, Mohd Faisal Ibrahim, Ali J. Abboud, Yazan Aljeroudi).
 
 Each weight layer of an INT-8 network selects one protection option (none,
 parity, SECDED, DEC-TED, optionally with 2- or 4-way bit interleaving) under a
@@ -12,6 +11,10 @@ Pareto fronts and refined by a short evaluation-in-the-loop local search.
 
 The trained networks, all per-seed results and the decoder-sensitivity runs are
 deposited at Zenodo (DOI 10.5281/zenodo.24759491).
+
+## Revision (December 2026)
+
+`analysis/rev4/` and `results/rev4/` hold the referee-revision experiments: pass-through and guarded reload DUE policies (count and Hsiao decoders), BER sweep at 1e-4 and 3e-4, uniform codes on 100 held-out draws, greedy-MCKP and value-density solver ablations, guarded baselines with a GA/CEM sweep, held-out additivity, measured harm ratios, two-way cluster bootstrap and array-cost layouts. `checkpoints/mobilenetv2_cifar100_s7.pth` is the second MobileNetV2 checkpoint (different seed). `scripts/r4_pod.sh` ran them.
 
 ## Contents
 

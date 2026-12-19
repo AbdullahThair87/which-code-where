@@ -1,7 +1,7 @@
 """
 config.py — every constant the experiments depend on, in one place.
 
-Defaults reproduce the protocol of the manuscript
+Defaults reproduce the protocol of the IEEE Access manuscript
 ("Cooperative Multi-Agent Reinforcement Learning With Monotonic Value
 Factorization for Budget-Aware Soft-Error Protection of Quantized DNNs"):
 

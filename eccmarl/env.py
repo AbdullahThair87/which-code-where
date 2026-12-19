@@ -20,6 +20,8 @@ comparisons) and the number of *fresh* evaluations (the wall-clock axis).
 
 from __future__ import annotations
 
+import os
+
 import math
 import time
 from collections import OrderedDict, defaultdict
@@ -86,7 +88,12 @@ class ProtectionEnv:
     @torch.no_grad()
     def _predict(self, split: Split) -> torch.Tensor:
         bs = self.cfg.batch_size
-        out = [self.model(split.images[i:i + bs]).argmax(1) for i in range(0, len(split), bs)]
+        if split.images.dtype == torch.uint8:
+            from .data import normalise_uint8
+            out = [self.model(normalise_uint8(split.images[i:i + bs])).argmax(1)
+                   for i in range(0, len(split), bs)]
+        else:
+            out = [self.model(split.images[i:i + bs]).argmax(1) for i in range(0, len(split), bs)]
         return torch.cat(out)
 
     @property
@@ -261,6 +268,8 @@ def build_env(cfg: ExperimentConfig, device: Optional[torch.device] = None) -> P
     from .data import load_splits
     from .modelzoo import load_int8_model
 
+    if device is None and os.environ.get("ECCMARL_DEVICE"):
+        device = torch.device(os.environ["ECCMARL_DEVICE"])
     device = device or (torch.device("cuda") if torch.cuda.is_available() else torch.device("cpu"))
     model = load_int8_model(cfg, device)
     return ProtectionEnv(model, load_splits(cfg, device), cfg)

@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "eccmarl"
 version = "1.0.0"
-description = "Budget-aware selective SECDED protection of quantized DNNs with cooperative multi-agent RL"
+description = "Per-layer ECC allocation for quantized DNN weight memories under a check-bit budget"
 requires-python = ">=3.9"
 dependencies = ["torch>=2.1", "torchvision>=0.16", "numpy>=1.24", "scipy>=1.10", "matplotlib>=3.7"]
 
