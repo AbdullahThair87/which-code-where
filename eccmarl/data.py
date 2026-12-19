@@ -41,8 +41,62 @@ _CIFAR100_STD = [0.2673, 0.2564, 0.2762]
 _N_TAIL = 5_000
 
 
+_IMAGENET_MEAN = [0.485, 0.456, 0.406]
+_IMAGENET_STD = [0.229, 0.224, 0.225]
+IMAGENETV2_URL = ("https://huggingface.co/datasets/vaishaal/ImageNetV2/resolve/main/"
+                  "imagenetv2-matched-frequency.tar.gz")
+
+
 def norm_stats(dataset: str):
-    return {"cifar10": (_CIFAR_MEAN, _CIFAR_STD), "cifar100": (_CIFAR100_MEAN, _CIFAR100_STD)}[dataset]
+    return {"cifar10": (_CIFAR_MEAN, _CIFAR_STD), "cifar100": (_CIFAR100_MEAN, _CIFAR100_STD),
+            "imagenetv2": (_IMAGENET_MEAN, _IMAGENET_STD)}[dataset]
+
+
+def normalise_uint8(x: torch.Tensor) -> torch.Tensor:
+    """ImageNet splits are stored as uint8 (10k x 3 x 224 x 224 = 1.5 GB) and
+    normalised batch by batch."""
+    m = torch.tensor(_IMAGENET_MEAN, device=x.device).view(1, 3, 1, 1)
+    s = torch.tensor(_IMAGENET_STD, device=x.device).view(1, 3, 1, 1)
+    return (x.float() / 255.0 - m) / s
+
+
+def _imagenetv2(data_dir: str) -> Split:
+    """ImageNetV2 matched-frequency (Recht et al., ICML 2019): 10,000 images,
+    10 per class, folders named by the ImageNet class index. Resize 256 ->
+    centre crop 224, kept as uint8. Images are shuffled once with a fixed seed
+    so the two halves both cover all classes."""
+    import tarfile
+    import urllib.request
+    from PIL import Image
+    import torchvision.transforms as T
+
+    root = os.path.join(data_dir, "imagenetv2-matched-frequency-format-val")
+    if not os.path.isdir(root):
+        os.makedirs(data_dir, exist_ok=True)
+        tgz = os.path.join(data_dir, "imagenetv2-matched-frequency.tar.gz")
+        if not os.path.isfile(tgz):
+            urllib.request.urlretrieve(IMAGENETV2_URL, tgz + ".part")
+            os.replace(tgz + ".part", tgz)
+        with tarfile.open(tgz) as tf:
+            tf.extractall(data_dir, filter="data")
+    tfm = T.Compose([T.Resize(256), T.CenterCrop(224), T.PILToTensor()])
+    items = []
+    for c in sorted(os.listdir(root), key=lambda d: int(d) if d.isdigit() else -1):
+        if not c.isdigit():
+            continue
+        for f in sorted(os.listdir(os.path.join(root, c))):
+            items.append((os.path.join(root, c, f), int(c)))
+    if len(items) != 10_000:
+        raise IOError(f"ImageNetV2: expected 10,000 images, found {len(items)}")
+    perm = torch.randperm(len(items), generator=torch.Generator().manual_seed(0)).tolist()
+    xs = torch.empty(len(items), 3, 224, 224, dtype=torch.uint8)
+    ys = torch.empty(len(items), dtype=torch.long)
+    for k, j in enumerate(perm):
+        path, y = items[j]
+        with Image.open(path) as im:
+            xs[k] = tfm(im.convert("RGB"))
+        ys[k] = y
+    return Split(xs, ys)
 
 
 @dataclass
@@ -122,7 +176,13 @@ def load_splits(cfg: ExperimentConfig, device: torch.device) -> Dict[str, Split]
         raw = torch.load(cache, weights_only=False)
         splits = {k: Split(*v) for k, v in raw.items()}
     else:
-        if cfg.search_split == "train_tail":
+        if cfg.dataset == "imagenetv2":
+            if cfg.search_split != "test_half":
+                raise ValueError("imagenetv2 supports only search_split='test_half'")
+            allv2 = _imagenetv2(cfg.data_dir)
+            pool = Split(allv2.images[:5_000], allv2.labels[:5_000])
+            heldout = Split(allv2.images[5_000:], allv2.labels[5_000:])
+        elif cfg.search_split == "train_tail":
             tr = torchvision_dataset(cfg.dataset, cfg.data_dir, train=True)
             tail = range(len(tr) - _N_TAIL, len(tr))
             pool = _materialise(tr, tail)

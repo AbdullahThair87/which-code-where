@@ -165,3 +165,22 @@ def test_hsiao_and_reload_layer_faults():
     s_hsiao = layer_faults(n, "secded", get_fault_model("burst0.60_hsiao"), 3e-3, 7, dev)[2]
     assert s_count.words_hit == s_hsiao.words_hit
     assert s_hsiao.silent <= s_count.silent
+
+
+def test_beam28_preset_and_long_bursts():
+    import math
+    from eccmarl.faultmodels import BEAM28_PMF, get_fault_model, layer_faults
+    fm = get_fault_model("beam28_hsiao_reload")
+    assert fm.burst_pmf == BEAM28_PMF and fm.decoder == "hsiao" and fm.due_policy == "reload"
+    assert math.isclose(sum(p for _, p in BEAM28_PMF), 1.0)
+    assert max(b for b, _ in BEAM28_PMF) == 16
+    # bursts longer than the 4-way interleave must reach a DEC-TED word as >= 2 flips
+    from dataclasses import replace
+    only16 = replace(get_fault_model("beam28_il4"), burst_pmf=((16, 1.0),))
+    seen_multi = False
+    for seed in range(20):
+        w, b, st = layer_faults(4096, "dected_il4", only16, 2e-3, seed, torch.device("cpu"))
+        if st.due + st.silent > 0:
+            seen_multi = True
+            break
+    assert seen_multi

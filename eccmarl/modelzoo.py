@@ -225,6 +225,14 @@ def load_fp32(cfg: ExperimentConfig, device: Optional[torch.device] = None,
     if cfg.dataset == "synthetic":
         return _train_synthetic(cfg).to(device).eval()
 
+    if cfg.dataset == "imagenetv2":
+        # torchvision's ImageNet-1k ResNet-50 (IMAGENET1K_V1, 76.13 % top-1 on the
+        # ImageNet validation set); weights cached by torch.hub
+        import torchvision
+        if cfg.model != "resnet50":
+            raise ValueError("imagenetv2 is wired for resnet50 only")
+        m = torchvision.models.resnet50(weights=torchvision.models.ResNet50_Weights.IMAGENET1K_V1)
+        return m.to(device).eval()
     path = checkpoint_path(cfg)
     if not os.path.isfile(path):
         if has_pretrained(cfg.model, cfg.dataset):

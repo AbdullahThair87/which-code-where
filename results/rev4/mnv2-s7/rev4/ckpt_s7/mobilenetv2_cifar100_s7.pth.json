@@ -1,0 +1,9 @@
+{
+  "model": "mobilenetv2",
+  "dataset": "cifar100",
+  "epochs": 150,
+  "fp32_test_acc": 0.7579,
+  "int8_ptq_test_acc": 0.7572,
+  "int8_test_acc": 0.7572,
+  "format": "unfused"
+}

@@ -96,7 +96,7 @@ MODEL_REGISTRY: Dict[str, Callable[..., nn.Module]] = {
     "mobilenetv2": build_cifar_mobilenetv2,
 }
 
-NUM_CLASSES = {"cifar10": 10, "mnist": 10, "synthetic": 10, "cifar100": 100}
+NUM_CLASSES = {"cifar10": 10, "mnist": 10, "synthetic": 10, "cifar100": 100, "imagenetv2": 1000}
 
 
 def num_classes(dataset: str) -> int:

@@ -101,6 +101,15 @@ class FaultModel:
 # scaled nodes: mostly single-bit, a sizeable 2-bit fraction, a small tail.
 SRAM_BURST_PMF = ((1, 0.70), (2, 0.20), (3, 0.06), (4, 0.04))
 
+# Measured multiplicity distribution of a 28 nm planar SRAM in a real-time
+# atmospheric test (Zhang et al., Acta Phys. Sin. 72(14):146101, 2023,
+# doi:10.7498/aps.72.20230161): 56 SEU events in 6651 h at 4300 m, 24 single-bit
+# upsets and 32 multi-cell upsets; MCU2 21 %, MCU3 13 %, MCU4 14 %, and the
+# remaining ~9 % spread over MCU5, MCU6, MCU8 and MCU16 (split equally here).
+# The tail beyond 4 bits is what a 4-way interleaved DEC-TED word cannot absorb.
+BEAM28_PMF = ((1, 0.43), (2, 0.21), (3, 0.13), (4, 0.14),
+              (5, 0.0225), (6, 0.0225), (8, 0.0225), (16, 0.0225))
+
 PRESETS: Dict[str, FaultModel] = {
     "ideal": FaultModel("ideal", ideal_ecc=True),
     "iid": FaultModel("iid"),
@@ -108,6 +117,9 @@ PRESETS: Dict[str, FaultModel] = {
     "burst": FaultModel("burst", burst_pmf=SRAM_BURST_PMF),
     "burst_keep": FaultModel("burst_keep", burst_pmf=SRAM_BURST_PMF, due_policy="keep"),
     "burst_il4": FaultModel("burst_il4", burst_pmf=SRAM_BURST_PMF, interleave=4),
+    "beam28": FaultModel("beam28", burst_pmf=BEAM28_PMF),
+    "beam28_il2": FaultModel("beam28_il2", burst_pmf=BEAM28_PMF, interleave=2),
+    "beam28_il4": FaultModel("beam28_il4", burst_pmf=BEAM28_PMF, interleave=4),
 }
 
 
@@ -139,10 +151,17 @@ def get_fault_model(name: str) -> FaultModel:
     restored from a clean copy instead of zeroed), e.g. 'burst0.60_hsiao_reload'."""
     from dataclasses import replace
     mods = {}
-    for suf, kv in (("_reload", ("due_policy", "reload")), ("_hsiao", ("decoder", "hsiao"))):
-        while name.endswith(suf):
-            name = name[: -len(suf)]
-            mods[kv[0]] = kv[1]
+    sufs = (("_reload", ("due_policy", "reload")), ("_keep", ("due_policy", "keep")),
+            ("_hsiao", ("decoder", "hsiao")))
+    if name not in PRESETS:
+        changed = True
+        while changed:
+            changed = False
+            for suf, kv in sufs:
+                if name.endswith(suf) and name not in PRESETS:
+                    name = name[: -len(suf)]
+                    mods[kv[0]] = kv[1]
+                    changed = True
     if name.startswith("burst") and name[5:9].replace(".", "").isdigit() and name not in PRESETS:
         rest = name[5:]
         q, _, il = rest.partition("_il")

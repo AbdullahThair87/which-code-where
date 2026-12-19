@@ -1,0 +1,1277 @@
+GPU: NVIDIA GeForce RTX 3090
+[notice] To update, run: python -m pip install --upgrade pip
+fatal: pathspec 'rev4' did not match any files
+Fetching 1 files:   0%|          | 0/1 [00:00<?, ?it/s]Exception ignored in: <function BaseFileLock.__del__ at 0x7548049e8d60>
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.11/dist-packages/filelock/_api.py", line 317, in __del__
+    self.release(force=True)
+  File "/usr/local/lib/python3.11/dist-packages/filelock/_api.py", line 280, in release
+    if self.is_locked:
+       ^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/dist-packages/filelock/_api.py", line 190, in is_locked
+    return self._context.lock_file_fd is not None
+           ^^^^^^^^^^^^^
+AttributeError: 'UnixFileLock' object has no attribute '_context'
+Your IP address has downloaded a large amount without being logged in over the last 30 days. To protect our platform health, once it reaches the max quota for anonymous downloads, downloads will be throttled or blocked. Log in to use your account's own allowance.
+Exception ignored in: <function BaseFileLock.__del__ at 0x7548049e8d60>
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.11/dist-packages/filelock/_api.py", line 317, in __del__
+    self.release(force=True)
+  File "/usr/local/lib/python3.11/dist-packages/filelock/_api.py", line 280, in release
+    if self.is_locked:
+       ^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/dist-packages/filelock/_api.py", line 190, in is_locked
+    return self._context.lock_file_fd is not None
+           ^^^^^^^^^^^^^
+AttributeError: 'UnixFileLock' object has no attribute '_context'
+Exception ignored in: <function BaseFileLock.__del__ at 0x7548049e8d60>
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.11/dist-packages/filelock/_api.py", line 317, in __del__
+    self.release(force=True)
+  File "/usr/local/lib/python3.11/dist-packages/filelock/_api.py", line 280, in release
+    if self.is_locked:
+       ^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/dist-packages/filelock/_api.py", line 190, in is_locked
+    return self._context.lock_file_fd is not None
+           ^^^^^^^^^^^^^
+AttributeError: 'UnixFileLock' object has no attribute '_context'
+Fetching 1 files: 100%|██████████| 1/1 [00:02<00:00,  2.24s/it]Fetching 1 files: 100%|██████████| 1/1 [00:02<00:00,  2.24s/it]
+/workspace/repo/scripts/rev3_data.py:40: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at ../torch/csrc/utils/tensor_numpy.cpp:206.)
+  x = torch.from_numpy(a).permute(2, 0, 1).float().div(255.0)    # == ToTensor
+wrote data/splits_cifar10_test_half.pt (10000, 3, 32, 32)
+P0 = {'search': 0.9500000476837158, 'selection': 0.9497999548912048, 'heldout': 0.9513999819755554}; reference P0 = {'search': 0.9500000476837158, 'selection': 0.9497999548912048, 'heldout': 0.9513999819755554}
+15 result files
+  policies burst0.30:3e-3|0|codes+il|0.25|greedy_mckp: same=True pred=0.0984/0.09844995737075846 acc=0.9481 exact=0.9480999767780304
+  policies burst0.30:3e-3|0|codes+il|0.25|density: same=False pred=0.0977/0.09844995737075846 acc=0.9470 exact=0.9480999767780304
+  policies burst0.30:3e-3|0|codes+il|0.5|greedy_mckp: same=True pred=0.0997/0.0997499585151676 acc=0.9487 exact=0.9487199753522872
+  policies burst0.30:3e-3|0|codes+il|0.5|density: same=False pred=0.0991/0.0997499585151676 acc=0.9484 exact=0.9487199753522872
+  policies burst0.30:3e-3|0|codes+il|1.0|greedy_mckp: same=True pred=0.0998/0.0998499482870106 acc=0.9487 exact=0.9487399727106094
+  policies burst0.30:3e-3|0|codes+il|1.0|density: same=False pred=0.0994/0.0998499482870106 acc=0.9488 exact=0.9487399727106094
+  policies burst0.30:3e-3|0|codes+il|1.5|greedy_mckp: same=True pred=0.0998/0.0998499482870106 acc=0.9487 exact=0.9487399727106094
+  policies burst0.30:3e-3|0|codes+il|1.5|density: same=False pred=0.0994/0.0998499482870106 acc=0.9488 exact=0.9487399727106094
+  policies burst0.30:3e-3|0|codes+il|2.0|greedy_mckp: same=True pred=0.0998/0.0998499482870106 acc=0.9487 exact=0.9487399727106094
+  policies burst0.30:3e-3|0|codes+il|2.0|density: same=False pred=0.0994/0.0998499482870106 acc=0.9488 exact=0.9487399727106094
+  policies burst0.30:3e-3|0|codes|0.25|greedy_mckp: same=True pred=0.0893/0.08929999768734015 acc=0.9293 exact=0.9292699754238128
+  policies burst0.30:3e-3|0|codes|0.25|density: same=True pred=0.0893/0.08929999768734015 acc=0.9293 exact=0.9292699754238128
+  policies burst0.30:3e-3|0|codes|0.5|greedy_mckp: same=False pred=0.0911/0.0912999719381336 acc=0.9325 exact=0.9323099792003632
+  policies burst0.30:3e-3|0|codes|0.5|density: same=False pred=0.0902/0.0912999719381336 acc=0.9321 exact=0.9323099792003632
+  policies burst0.30:3e-3|0|codes|1.0|greedy_mckp: same=True pred=0.0915/0.09149997532367748 acc=0.9328 exact=0.9327999770641326
+  policies burst0.30:3e-3|0|codes|1.0|density: same=False pred=0.0908/0.09149997532367748 acc=0.9327 exact=0.9327999770641326
+  policies burst0.30:3e-3|0|codes|1.5|greedy_mckp: same=True pred=0.0915/0.09149997532367748 acc=0.9328 exact=0.9327999770641326
+  policies burst0.30:3e-3|0|codes|1.5|density: same=False pred=0.0908/0.09149997532367748 acc=0.9327 exact=0.9327999770641326
+  policies burst0.30:3e-3|0|codes|2.0|greedy_mckp: same=True pred=0.0915/0.09149997532367748 acc=0.9328 exact=0.9327999770641326
+  policies burst0.30:3e-3|0|codes|2.0|density: same=False pred=0.0908/0.09149997532367748 acc=0.9327 exact=0.9327999770641326
+  policies burst0.30:3e-3|1|codes+il|0.25|greedy_mckp: same=True pred=0.1116/0.11160006225109104 acc=0.9458 exact=0.9458299905061722
+  policies burst0.30:3e-3|1|codes+il|0.25|density: same=False pred=0.1064/0.11160006225109104 acc=0.9463 exact=0.9458299905061722
+  policies burst0.30:3e-3|1|codes+il|0.5|greedy_mckp: same=True pred=0.1146/0.1146000683307648 acc=0.9468 exact=0.9468199789524079
+  policies burst0.30:3e-3|1|codes+il|0.5|density: same=False pred=0.1095/0.1146000683307648 acc=0.9482 exact=0.9468199789524079
+  policies burst0.30:3e-3|1|codes+il|1.0|greedy_mckp: same=True pred=0.1154/0.11540005505084988 acc=0.9472 exact=0.9472199767827988
+  policies burst0.30:3e-3|1|codes+il|1.0|density: same=False pred=0.1115/0.11540005505084988 acc=0.9488 exact=0.9472199767827988
+  policies burst0.30:3e-3|1|codes+il|1.5|greedy_mckp: same=True pred=0.1154/0.11540005505084988 acc=0.9472 exact=0.9472199767827988
+  policies burst0.30:3e-3|1|codes+il|1.5|density: same=False pred=0.1115/0.11540005505084988 acc=0.9488 exact=0.9472199767827988
+  policies burst0.30:3e-3|1|codes+il|2.0|greedy_mckp: same=True pred=0.1154/0.11540005505084988 acc=0.9472 exact=0.9472199767827988
+  policies burst0.30:3e-3|1|codes+il|2.0|density: same=False pred=0.1115/0.11540005505084988 acc=0.9488 exact=0.9472199767827988
+  policies burst0.30:3e-3|1|codes|0.25|greedy_mckp: same=False pred=0.1008/0.10080001652240722 acc=0.9224 exact=0.9230499744415284
+  policies burst0.30:3e-3|1|codes|0.25|density: same=False pred=0.0936/0.10080001652240722 acc=0.9286 exact=0.9230499744415284
+  policies burst0.30:3e-3|1|codes|0.5|greedy_mckp: same=False pred=0.1050/0.10530003011226624 acc=0.9269 exact=0.9281999737024307
+  policies burst0.30:3e-3|1|codes|0.5|density: same=False pred=0.0986/0.10530003011226624 acc=0.9313 exact=0.9281999737024307
+  policies burst0.30:3e-3|1|codes|1.0|greedy_mckp: same=True pred=0.1073/0.10730001926422095 acc=0.9275 exact=0.9274799793958663
+  policies burst0.30:3e-3|1|codes|1.0|density: same=False pred=0.1008/0.10730001926422095 acc=0.9317 exact=0.9274799793958663
+  policies burst0.30:3e-3|1|codes|1.5|greedy_mckp: same=True pred=0.1077/0.10765002071857427 acc=0.9276 exact=0.9276399791240693
+  policies burst0.30:3e-3|1|codes|1.5|density: same=False pred=0.1015/0.10765002071857427 acc=0.9319 exact=0.9276399791240693
+  policies burst0.30:3e-3|1|codes|2.0|greedy_mckp: same=True pred=0.1077/0.10765002071857427 acc=0.9276 exact=0.9276399791240693
+  policies burst0.30:3e-3|1|codes|2.0|density: same=False pred=0.1016/0.10765002071857427 acc=0.9320 exact=0.9276399791240693
+  policies burst0.30:3e-3|2|codes+il|0.25|greedy_mckp: same=False pred=0.1482/0.14894996285438533 acc=0.9451 exact=0.9437999725341797
+  policies burst0.30:3e-3|2|codes+il|0.25|density: same=False pred=0.1419/0.14894996285438533 acc=0.9468 exact=0.9437999725341797
+  policies burst0.30:3e-3|2|codes+il|0.5|greedy_mckp: same=False pred=0.1512/0.15134996473789203 acc=0.9459 exact=0.9459199726581573
+  policies burst0.30:3e-3|2|codes+il|0.5|density: same=False pred=0.1453/0.15134996473789203 acc=0.9482 exact=0.9459199726581573
+  policies burst0.30:3e-3|2|codes+il|1.0|greedy_mckp: same=True pred=0.1529/0.15294996201992023 acc=0.9460 exact=0.9459899723529815
+  policies burst0.30:3e-3|2|codes+il|1.0|density: same=False pred=0.1468/0.15294996201992023 acc=0.9486 exact=0.9459899723529815
+  policies burst0.30:3e-3|2|codes+il|1.5|greedy_mckp: same=True pred=0.1531/0.153099951148033 acc=0.9462 exact=0.9461699694395065
+  policies burst0.30:3e-3|2|codes+il|1.5|density: same=False pred=0.1481/0.153099951148033 acc=0.9488 exact=0.9461699694395065
+  policies burst0.30:3e-3|2|codes+il|2.0|greedy_mckp: same=True pred=0.1531/0.153099951148033 acc=0.9462 exact=0.9461699694395065
+  policies burst0.30:3e-3|2|codes+il|2.0|density: same=False pred=0.1481/0.153099951148033 acc=0.9488 exact=0.9461699694395065
+  policies burst0.30:3e-3|2|codes|0.25|greedy_mckp: same=False pred=0.1441/0.14429991245269808 acc=0.9285 exact=0.9282799780368804
+  policies burst0.30:3e-3|2|codes|0.25|density: same=False pred=0.1440/0.14429991245269808 acc=0.9286 exact=0.9282799780368804
+  policies burst0.30:3e-3|2|codes|0.5|greedy_mckp: same=True pred=0.1491/0.1490999132394794 acc=0.9310 exact=0.9309599727392197
+  policies burst0.30:3e-3|2|codes|0.5|density: same=False pred=0.1480/0.1490999132394794 acc=0.9310 exact=0.9309599727392197
+  policies burst0.30:3e-3|2|codes|1.0|greedy_mckp: same=False pred=0.1507/0.15104990601539653 acc=0.9316 exact=0.931429973244667
+  policies burst0.30:3e-3|2|codes|1.0|density: same=False pred=0.1506/0.15104990601539653 acc=0.9318 exact=0.931429973244667
+  policies burst0.30:3e-3|2|codes|1.5|greedy_mckp: same=True pred=0.1516/0.15164989829063458 acc=0.9318 exact=0.9318199783563614
+  policies burst0.30:3e-3|2|codes|1.5|density: same=False pred=0.1515/0.15164989829063458 acc=0.9318 exact=0.9318199783563614
+  policies burst0.30:3e-3|2|codes|2.0|greedy_mckp: same=True pred=0.1516/0.15164989829063458 acc=0.9318 exact=0.9318199783563614
+  policies burst0.30:3e-3|2|codes|2.0|density: same=False pred=0.1515/0.15164989829063458 acc=0.9318 exact=0.9318199783563614
+  policies burst0.30:3e-3|3|codes+il|0.25|greedy_mckp: same=False pred=0.0932/0.09355000853538548 acc=0.9475 exact=0.945599976181984
+  policies burst0.30:3e-3|3|codes+il|0.25|density: same=False pred=0.0861/0.09355000853538548 acc=0.9467 exact=0.945599976181984
+  policies burst0.30:3e-3|3|codes+il|0.5|greedy_mckp: same=True pred=0.0967/0.09670000076294 acc=0.9487 exact=0.948669970035553
+  policies burst0.30:3e-3|3|codes+il|0.5|density: same=False pred=0.0914/0.09670000076294 acc=0.9486 exact=0.948669970035553
+  policies burst0.30:3e-3|3|codes+il|1.0|greedy_mckp: same=False pred=0.0968/0.09679999947547968 acc=0.9487 exact=0.9487799793481827
+  policies burst0.30:3e-3|3|codes+il|1.0|density: same=False pred=0.0931/0.09679999947547968 acc=0.9492 exact=0.9487799793481827
+  policies burst0.30:3e-3|3|codes+il|1.5|greedy_mckp: same=True pred=0.0969/0.096850004792214 acc=0.9489 exact=0.9489299714565277
+  policies burst0.30:3e-3|3|codes+il|1.5|density: same=False pred=0.0934/0.096850004792214 acc=0.9494 exact=0.9489299714565277
+  policies burst0.30:3e-3|3|codes+il|2.0|greedy_mckp: same=True pred=0.0969/0.096850004792214 acc=0.9489 exact=0.9489299714565277
+  policies burst0.30:3e-3|3|codes+il|2.0|density: same=False pred=0.0934/0.096850004792214 acc=0.9494 exact=0.9489299714565277
+  policies burst0.30:3e-3|3|codes|0.25|greedy_mckp: same=False pred=0.0855/0.08550000488758092 acc=0.9280 exact=0.9281599789857864
+  policies burst0.30:3e-3|3|codes|0.25|density: same=False pred=0.0829/0.08550000488758092 acc=0.9288 exact=0.9281599789857864
+  policies burst0.30:3e-3|3|codes|0.5|greedy_mckp: same=True pred=0.0900/0.09000000059604646 acc=0.9314 exact=0.9314499735832215
+  policies burst0.30:3e-3|3|codes|0.5|density: same=False pred=0.0884/0.09000000059604646 acc=0.9316 exact=0.9314499735832215
+  policies burst0.30:3e-3|3|codes|1.0|greedy_mckp: same=False pred=0.0906/0.09100001156330106 acc=0.9318 exact=0.931609982252121
+  policies burst0.30:3e-3|3|codes|1.0|density: same=False pred=0.0903/0.09100001156330106 acc=0.9322 exact=0.931609982252121
+  policies burst0.30:3e-3|3|codes|1.5|greedy_mckp: same=True pred=0.0917/0.09165001511573784 acc=0.9320 exact=0.9319599777460098
+  policies burst0.30:3e-3|3|codes|1.5|density: same=False pred=0.0913/0.09165001511573784 acc=0.9327 exact=0.9319599777460098
+  policies burst0.30:3e-3|3|codes|2.0|greedy_mckp: same=True pred=0.0917/0.09165001511573784 acc=0.9320 exact=0.9319599777460098
+  policies burst0.30:3e-3|3|codes|2.0|density: same=False pred=0.0913/0.09165001511573784 acc=0.9327 exact=0.9319599777460098
+  policies burst0.30:3e-3|4|codes+il|0.25|greedy_mckp: same=True pred=0.1315/0.13145003318786602 acc=0.9417 exact=0.9417499780654908
+  policies burst0.30:3e-3|4|codes+il|0.25|density: same=False pred=0.1235/0.13145003318786602 acc=0.9443 exact=0.9417499780654908
+  policies burst0.30:3e-3|4|codes+il|0.5|greedy_mckp: same=True pred=0.1348/0.13480003923177697 acc=0.9441 exact=0.9441199779510498
+  policies burst0.30:3e-3|4|codes+il|0.5|density: same=False pred=0.1272/0.13480003923177697 acc=0.9474 exact=0.9441199779510498
+  policies burst0.30:3e-3|4|codes+il|1.0|greedy_mckp: same=True pred=0.1351/0.13510003536939602 acc=0.9441 exact=0.9440799802541733
+  policies burst0.30:3e-3|4|codes+il|1.0|density: same=False pred=0.1292/0.13510003536939602 acc=0.9478 exact=0.9440799802541733
+  policies burst0.30:3e-3|4|codes+il|1.5|greedy_mckp: same=True pred=0.1353/0.13525003194808932 acc=0.9442 exact=0.9442199856042862
+  policies burst0.30:3e-3|4|codes+il|1.5|density: same=False pred=0.1295/0.13525003194808932 acc=0.9477 exact=0.9442199856042862
+  policies burst0.30:3e-3|4|codes+il|2.0|greedy_mckp: same=True pred=0.1353/0.13525003194808932 acc=0.9442 exact=0.9442199856042862
+  policies burst0.30:3e-3|4|codes+il|2.0|density: same=False pred=0.1295/0.13525003194808932 acc=0.9477 exact=0.9442199856042862
+  policies burst0.30:3e-3|4|codes|0.25|greedy_mckp: same=True pred=0.1265/0.12645000815391544 acc=0.9282 exact=0.9281999826431274
+  policies burst0.30:3e-3|4|codes|0.25|density: same=False pred=0.1188/0.12645000815391544 acc=0.9276 exact=0.9281999826431274
+  policies burst0.30:3e-3|4|codes|0.5|greedy_mckp: same=True pred=0.1294/0.12944999635219573 acc=0.9300 exact=0.9300199717283248
+  policies burst0.30:3e-3|4|codes|0.5|density: same=False pred=0.1229/0.12944999635219573 acc=0.9311 exact=0.9300199717283248
+  policies burst0.30:3e-3|4|codes|1.0|greedy_mckp: same=True pred=0.1295/0.12949999272823332 acc=0.9298 exact=0.9297699809074402
+  policies burst0.30:3e-3|4|codes|1.0|density: same=False pred=0.1239/0.12949999272823332 acc=0.9316 exact=0.9297699809074402
+  policies burst0.30:3e-3|4|codes|1.5|greedy_mckp: same=True pred=0.1295/0.12949999272823332 acc=0.9298 exact=0.9297699809074402
+  policies burst0.30:3e-3|4|codes|1.5|density: same=False pred=0.1239/0.12949999272823332 acc=0.9318 exact=0.9297699809074402
+  policies burst0.30:3e-3|4|codes|2.0|greedy_mckp: same=True pred=0.1295/0.12949999272823332 acc=0.9298 exact=0.9297699809074402
+  policies burst0.30:3e-3|4|codes|2.0|density: same=False pred=0.1239/0.12949999272823332 acc=0.9318 exact=0.9297699809074402
+  policies burst0.60:3e-3|0|codes+il|0.25|greedy_mckp: same=True pred=0.0815/0.08154996931552855 acc=0.9455 exact=0.9454899698495864
+  policies burst0.60:3e-3|0|codes+il|0.25|density: same=False pred=0.0786/0.08154996931552855 acc=0.9466 exact=0.9454899698495864
+  policies burst0.60:3e-3|0|codes+il|0.5|greedy_mckp: same=True pred=0.0834/0.08339996039867364 acc=0.9460 exact=0.9460299789905549
+  policies burst0.60:3e-3|0|codes+il|0.5|density: same=False pred=0.0814/0.08339996039867364 acc=0.9480 exact=0.9460299789905549
+  policies burst0.60:3e-3|0|codes+il|1.0|greedy_mckp: same=False pred=0.0845/0.08454995155334444 acc=0.9461 exact=0.9464099794626236
+  policies burst0.60:3e-3|0|codes+il|1.0|density: same=False pred=0.0821/0.08454995155334444 acc=0.9481 exact=0.9464099794626236
+  policies burst0.60:3e-3|0|codes+il|1.5|greedy_mckp: same=True pred=0.0846/0.08459994792938197 acc=0.9466 exact=0.9465899795293808
+  policies burst0.60:3e-3|0|codes+il|1.5|density: same=False pred=0.0822/0.08459994792938197 acc=0.9481 exact=0.9465899795293808
+  policies burst0.60:3e-3|0|codes+il|2.0|greedy_mckp: same=True pred=0.0846/0.08459994792938197 acc=0.9466 exact=0.9465899795293808
+  policies burst0.60:3e-3|0|codes+il|2.0|density: same=False pred=0.0822/0.08459994792938197 acc=0.9481 exact=0.9465899795293808
+  policies burst0.60:3e-3|0|codes|0.25|greedy_mckp: same=False pred=0.0632/0.06444997787475554 acc=0.9168 exact=0.9164599746465683
+  policies burst0.60:3e-3|0|codes|0.25|density: same=False pred=0.0621/0.06444997787475554 acc=0.9169 exact=0.9164599746465683
+  policies burst0.60:3e-3|0|codes|0.5|greedy_mckp: same=True pred=0.0670/0.06704998314380606 acc=0.9190 exact=0.9190499752759933
+  policies burst0.60:3e-3|0|codes|0.5|density: same=False pred=0.0659/0.06704998314380606 acc=0.9207 exact=0.9190499752759933
+  policies burst0.60:3e-3|0|codes|1.0|greedy_mckp: same=True pred=0.0678/0.06779998242855023 acc=0.9196 exact=0.9196199774742126
+  policies burst0.60:3e-3|0|codes|1.0|density: same=False pred=0.0663/0.06779998242855023 acc=0.9214 exact=0.9196199774742126
+  policies burst0.60:3e-3|0|codes|1.5|greedy_mckp: same=True pred=0.0678/0.06779998242855023 acc=0.9196 exact=0.9196199774742126
+  policies burst0.60:3e-3|0|codes|1.5|density: same=False pred=0.0666/0.06779998242855023 acc=0.9216 exact=0.9196199774742126
+  policies burst0.60:3e-3|0|codes|2.0|greedy_mckp: same=True pred=0.0678/0.06779998242855023 acc=0.9196 exact=0.9196199774742126
+  policies burst0.60:3e-3|0|codes|2.0|density: same=False pred=0.0666/0.06779998242855023 acc=0.9216 exact=0.9196199774742126
+  policies burst0.60:3e-3|1|codes+il|0.25|greedy_mckp: same=True pred=0.0764/0.07640000581741302 acc=0.9455 exact=0.9454899698495864
+  policies burst0.60:3e-3|1|codes+il|0.25|density: same=False pred=0.0707/0.07640000581741302 acc=0.9482 exact=0.9454899698495864
+  policies burst0.60:3e-3|1|codes+il|0.5|greedy_mckp: same=False pred=0.0778/0.07795000374317135 acc=0.9473 exact=0.94612997174263
+  policies burst0.60:3e-3|1|codes+il|0.5|density: same=False pred=0.0734/0.07795000374317135 acc=0.9501 exact=0.94612997174263
+  policies burst0.60:3e-3|1|codes+il|1.0|greedy_mckp: same=True pred=0.0793/0.07925001382827723 acc=0.9479 exact=0.9478999733924866
+  policies burst0.60:3e-3|1|codes+il|1.0|density: same=False pred=0.0742/0.07925001382827723 acc=0.9502 exact=0.9478999733924866
+  policies burst0.60:3e-3|1|codes+il|1.5|greedy_mckp: same=True pred=0.0795/0.079450017213821 acc=0.9479 exact=0.9479199767112731
+  policies burst0.60:3e-3|1|codes+il|1.5|density: same=False pred=0.0743/0.079450017213821 acc=0.9503 exact=0.9479199767112731
+  policies burst0.60:3e-3|1|codes+il|2.0|greedy_mckp: same=True pred=0.0795/0.079450017213821 acc=0.9479 exact=0.9479199767112731
+  policies burst0.60:3e-3|1|codes+il|2.0|density: same=False pred=0.0743/0.079450017213821 acc=0.9503 exact=0.9479199767112731
+  policies burst0.60:3e-3|1|codes|0.25|greedy_mckp: same=True pred=0.0626/0.06255002319812775 acc=0.9220 exact=0.9220399796962738
+  policies burst0.60:3e-3|1|codes|0.25|density: same=False pred=0.0602/0.06255002319812775 acc=0.9237 exact=0.9220399796962738
+  policies burst0.60:3e-3|1|codes|0.5|greedy_mckp: same=True pred=0.0655/0.0654500365257264 acc=0.9247 exact=0.9246899724006653
+  policies burst0.60:3e-3|1|codes|0.5|density: same=False pred=0.0624/0.0654500365257264 acc=0.9251 exact=0.9246899724006653
+  policies burst0.60:3e-3|1|codes|1.0|greedy_mckp: same=True pred=0.0669/0.06690004169940961 acc=0.9251 exact=0.9250899761915207
+  policies burst0.60:3e-3|1|codes|1.0|density: same=False pred=0.0640/0.06690004169940961 acc=0.9268 exact=0.9250899761915207
+  policies burst0.60:3e-3|1|codes|1.5|greedy_mckp: same=True pred=0.0679/0.06785004138946549 acc=0.9249 exact=0.924869978427887
+  policies burst0.60:3e-3|1|codes|1.5|density: same=False pred=0.0653/0.06785004138946549 acc=0.9267 exact=0.924869978427887
+  policies burst0.60:3e-3|1|codes|2.0|greedy_mckp: same=True pred=0.0679/0.06785004138946549 acc=0.9249 exact=0.924869978427887
+  policies burst0.60:3e-3|1|codes|2.0|density: same=False pred=0.0655/0.06785004138946549 acc=0.9267 exact=0.924869978427887
+  policies burst0.60:3e-3|2|codes+il|0.25|greedy_mckp: same=True pred=0.0843/0.08429995775222754 acc=0.9445 exact=0.9444999754428863
+  policies burst0.60:3e-3|2|codes+il|0.25|density: same=False pred=0.0805/0.08429995775222754 acc=0.9456 exact=0.9444999754428863
+  policies burst0.60:3e-3|2|codes+il|0.5|greedy_mckp: same=True pred=0.0856/0.08564994931220976 acc=0.9460 exact=0.9459699720144272
+  policies burst0.60:3e-3|2|codes+il|0.5|density: same=False pred=0.0829/0.08564994931220976 acc=0.9489 exact=0.9459699720144272
+  policies burst0.60:3e-3|2|codes+il|1.0|greedy_mckp: same=False pred=0.0862/0.08624994158744781 acc=0.9463 exact=0.9459699720144272
+  policies burst0.60:3e-3|2|codes+il|1.0|density: same=False pred=0.0845/0.08624994158744781 acc=0.9490 exact=0.9459699720144272
+  policies burst0.60:3e-3|2|codes+il|1.5|greedy_mckp: same=False pred=0.0863/0.08634994328021967 acc=0.9465 exact=0.9462899714708328
+  policies burst0.60:3e-3|2|codes+il|1.5|density: same=False pred=0.0849/0.08634994328021967 acc=0.9492 exact=0.9462899714708328
+  policies burst0.60:3e-3|2|codes+il|2.0|greedy_mckp: same=True pred=0.0863/0.08634994626045189 acc=0.9463 exact=0.9463299810886383
+  policies burst0.60:3e-3|2|codes+il|2.0|density: same=False pred=0.0849/0.08634994626045189 acc=0.9492 exact=0.9463299810886383
+  policies burst0.60:3e-3|2|codes|0.25|greedy_mckp: same=True pred=0.0727/0.0726999640464781 acc=0.9205 exact=0.9205099821090699
+  policies burst0.60:3e-3|2|codes|0.25|density: same=False pred=0.0712/0.0726999640464781 acc=0.9207 exact=0.9205099821090699
+  policies burst0.60:3e-3|2|codes|0.5|greedy_mckp: same=True pred=0.0740/0.0739999592304228 acc=0.9221 exact=0.9221399784088135
+  policies burst0.60:3e-3|2|codes|0.5|density: same=False pred=0.0724/0.0739999592304228 acc=0.9236 exact=0.9221399784088135
+  policies burst0.60:3e-3|2|codes|1.0|greedy_mckp: same=True pred=0.0743/0.07429995536804179 acc=0.9220 exact=0.9219899743795394
+  policies burst0.60:3e-3|2|codes|1.0|density: same=False pred=0.0740/0.07429995536804179 acc=0.9249 exact=0.9219899743795394
+  policies burst0.60:3e-3|2|codes|1.5|greedy_mckp: same=True pred=0.0743/0.0743499547243116 acc=0.9219 exact=0.921919971704483
+  policies burst0.60:3e-3|2|codes|1.5|density: same=False pred=0.0740/0.0743499547243116 acc=0.9245 exact=0.921919971704483
+  policies burst0.60:3e-3|2|codes|2.0|greedy_mckp: same=True pred=0.0743/0.0743499547243116 acc=0.9219 exact=0.921919971704483
+  policies burst0.60:3e-3|2|codes|2.0|density: same=False pred=0.0740/0.0743499547243116 acc=0.9245 exact=0.921919971704483
+  policies burst0.60:3e-3|3|codes+il|0.25|greedy_mckp: same=True pred=0.0801/0.08010002672672256 acc=0.9468 exact=0.9468099772930145
+  policies burst0.60:3e-3|3|codes+il|0.25|density: same=False pred=0.0753/0.08010002672672256 acc=0.9467 exact=0.9468099772930145
+  policies burst0.60:3e-3|3|codes+il|0.5|greedy_mckp: same=False pred=0.0819/0.08185001909732814 acc=0.9482 exact=0.9484599709510804
+  policies burst0.60:3e-3|3|codes+il|0.5|density: same=False pred=0.0792/0.08185001909732814 acc=0.9492 exact=0.9484599709510804
+  policies burst0.60:3e-3|3|codes+il|1.0|greedy_mckp: same=True pred=0.0824/0.08235002458095542 acc=0.9491 exact=0.9490999728441238
+  policies burst0.60:3e-3|3|codes+il|1.0|density: same=False pred=0.0802/0.08235002458095542 acc=0.9497 exact=0.9490999728441238
+  policies burst0.60:3e-3|3|codes+il|1.5|greedy_mckp: same=True pred=0.0824/0.08235002458095542 acc=0.9491 exact=0.9490999728441238
+  policies burst0.60:3e-3|3|codes+il|1.5|density: same=False pred=0.0803/0.08235002458095542 acc=0.9496 exact=0.9490999728441238
+  policies burst0.60:3e-3|3|codes+il|2.0|greedy_mckp: same=True pred=0.0824/0.08235002458095542 acc=0.9491 exact=0.9490999728441238
+  policies burst0.60:3e-3|3|codes+il|2.0|density: same=False pred=0.0803/0.08235002458095542 acc=0.9496 exact=0.9490999728441238
+  policies burst0.60:3e-3|3|codes|0.25|greedy_mckp: same=True pred=0.0669/0.06685002446174587 acc=0.9194 exact=0.9193599790334701
+  policies burst0.60:3e-3|3|codes|0.25|density: same=False pred=0.0593/0.06685002446174587 acc=0.9204 exact=0.9193599790334701
+  policies burst0.60:3e-3|3|codes|0.5|greedy_mckp: same=True pred=0.0679/0.06785002946853591 acc=0.9206 exact=0.9205899715423584
+  policies burst0.60:3e-3|3|codes|0.5|density: same=False pred=0.0623/0.06785002946853591 acc=0.9229 exact=0.9205899715423584
+  policies burst0.60:3e-3|3|codes|1.0|greedy_mckp: same=True pred=0.0680/0.06800003349780986 acc=0.9204 exact=0.9204299718141555
+  policies burst0.60:3e-3|3|codes|1.0|density: same=False pred=0.0624/0.06800003349780986 acc=0.9233 exact=0.9204299718141555
+  policies burst0.60:3e-3|3|codes|1.5|greedy_mckp: same=True pred=0.0681/0.06805003285407968 acc=0.9206 exact=0.9205899775028229
+  policies burst0.60:3e-3|3|codes|1.5|density: same=False pred=0.0624/0.06805003285407968 acc=0.9233 exact=0.9205899775028229
+  policies burst0.60:3e-3|3|codes|2.0|greedy_mckp: same=True pred=0.0681/0.06805003285407968 acc=0.9206 exact=0.9205899775028229
+  policies burst0.60:3e-3|3|codes|2.0|density: same=False pred=0.0624/0.06805003285407968 acc=0.9233 exact=0.9205899775028229
+  policies burst0.60:3e-3|4|codes+il|0.25|greedy_mckp: same=True pred=0.0814/0.08140005469322237 acc=0.9458 exact=0.9457999736070632
+  policies burst0.60:3e-3|4|codes+il|0.25|density: same=False pred=0.0758/0.08140005469322237 acc=0.9471 exact=0.9457999736070632
+  policies burst0.60:3e-3|4|codes+il|0.5|greedy_mckp: same=False pred=0.0827/0.08305006027221706 acc=0.9478 exact=0.947579973936081
+  policies burst0.60:3e-3|4|codes+il|0.5|density: same=False pred=0.0781/0.08305006027221706 acc=0.9490 exact=0.947579973936081
+  policies burst0.60:3e-3|4|codes+il|1.0|greedy_mckp: same=True pred=0.0836/0.0835500508546832 acc=0.9475 exact=0.9475499808788299
+  policies burst0.60:3e-3|4|codes+il|1.0|density: same=False pred=0.0798/0.0835500508546832 acc=0.9490 exact=0.9475499808788299
+  policies burst0.60:3e-3|4|codes+il|1.5|greedy_mckp: same=True pred=0.0836/0.08355005681514771 acc=0.9482 exact=0.9482499748468399
+  policies burst0.60:3e-3|4|codes+il|1.5|density: same=False pred=0.0802/0.08355005681514771 acc=0.9489 exact=0.9482499748468399
+  policies burst0.60:3e-3|4|codes+il|2.0|greedy_mckp: same=True pred=0.0836/0.08355005681514771 acc=0.9482 exact=0.9482499748468399
+  policies burst0.60:3e-3|4|codes+il|2.0|density: same=False pred=0.0802/0.08355005681514771 acc=0.9489 exact=0.9482499748468399
+  policies burst0.60:3e-3|4|codes|0.25|greedy_mckp: same=True pred=0.0512/0.051199993491172935 acc=0.9219 exact=0.9218899786472321
+  policies burst0.60:3e-3|4|codes|0.25|density: same=False pred=0.0463/0.051199993491172935 acc=0.9199 exact=0.9218899786472321
+  policies burst0.60:3e-3|4|codes|0.5|greedy_mckp: same=True pred=0.0513/0.051349994540214716 acc=0.9224 exact=0.9223899751901626
+  policies burst0.60:3e-3|4|codes|0.5|density: same=False pred=0.0464/0.051349994540214716 acc=0.9204 exact=0.9223899751901626
+  policies burst0.60:3e-3|4|codes|1.0|greedy_mckp: same=True pred=0.0517/0.05169999003410364 acc=0.9224 exact=0.9223899781703949
+  policies burst0.60:3e-3|4|codes|1.0|density: same=False pred=0.0466/0.05169999003410364 acc=0.9206 exact=0.9223899781703949
+  policies burst0.60:3e-3|4|codes|1.5|greedy_mckp: same=True pred=0.0517/0.05169999003410364 acc=0.9224 exact=0.9223899781703949
+  policies burst0.60:3e-3|4|codes|1.5|density: same=False pred=0.0466/0.05169999003410364 acc=0.9206 exact=0.9223899781703949
+  policies burst0.60:3e-3|4|codes|2.0|greedy_mckp: same=True pred=0.0517/0.05169999003410364 acc=0.9224 exact=0.9223899781703949
+  policies burst0.60:3e-3|4|codes|2.0|density: same=False pred=0.0466/0.05169999003410364 acc=0.9206 exact=0.9223899781703949
+  policies iid:3e-3|0|codes+il|0.25|greedy_mckp: same=True pred=0.1793/0.1793000206351283 acc=0.9458 exact=0.9458299726247787
+  policies iid:3e-3|0|codes+il|0.25|density: same=False pred=0.1694/0.1793000206351283 acc=0.9469 exact=0.9458299726247787
+  policies iid:3e-3|0|codes+il|0.5|greedy_mckp: same=True pred=0.1825/0.18254999667406113 acc=0.9473 exact=0.9472799748182297
+  policies iid:3e-3|0|codes+il|0.5|density: same=False pred=0.1737/0.18254999667406113 acc=0.9489 exact=0.9472799748182297
+  policies iid:3e-3|0|codes+il|1.0|greedy_mckp: same=True pred=0.1825/0.18254999667406113 acc=0.9473 exact=0.9472799748182297
+  policies iid:3e-3|0|codes+il|1.0|density: same=False pred=0.1752/0.18254999667406113 acc=0.9489 exact=0.9472799748182297
+  policies iid:3e-3|0|codes+il|1.5|greedy_mckp: same=True pred=0.1825/0.18254999667406113 acc=0.9473 exact=0.9472799748182297
+  policies iid:3e-3|0|codes+il|1.5|density: same=False pred=0.1752/0.18254999667406113 acc=0.9489 exact=0.9472799748182297
+  policies iid:3e-3|0|codes+il|2.0|greedy_mckp: same=True pred=0.1825/0.18254999667406113 acc=0.9473 exact=0.9472799748182297
+  policies iid:3e-3|0|codes+il|2.0|density: same=False pred=0.1752/0.18254999667406113 acc=0.9489 exact=0.9472799748182297
+  policies iid:3e-3|0|codes|0.25|greedy_mckp: same=True pred=0.1769/0.17690005451440804 acc=0.9463 exact=0.9463399708271026
+  policies iid:3e-3|0|codes|0.25|density: same=False pred=0.1701/0.17690005451440804 acc=0.9473 exact=0.9463399708271026
+  policies iid:3e-3|0|codes|0.5|greedy_mckp: same=True pred=0.1808/0.18080005496740337 acc=0.9481 exact=0.9480899721384048
+  policies iid:3e-3|0|codes|0.5|density: same=False pred=0.1758/0.18080005496740337 acc=0.9492 exact=0.9480899721384048
+  policies iid:3e-3|0|codes|1.0|greedy_mckp: same=True pred=0.1810/0.18100004941225045 acc=0.9481 exact=0.9480699807405472
+  policies iid:3e-3|0|codes|1.0|density: same=False pred=0.1785/0.18100004941225045 acc=0.9497 exact=0.9480699807405472
+  policies iid:3e-3|0|codes|1.5|greedy_mckp: same=True pred=0.1810/0.18100004941225045 acc=0.9481 exact=0.9480699807405472
+  policies iid:3e-3|0|codes|1.5|density: same=False pred=0.1785/0.18100004941225045 acc=0.9497 exact=0.9480699807405472
+  policies iid:3e-3|0|codes|2.0|greedy_mckp: same=True pred=0.1810/0.18100004941225045 acc=0.9481 exact=0.9480699807405472
+  policies iid:3e-3|0|codes|2.0|density: same=False pred=0.1785/0.18100004941225045 acc=0.9497 exact=0.9480699807405472
+  policies iid:3e-3|1|codes+il|0.25|greedy_mckp: same=True pred=0.1857/0.18569990992546048 acc=0.9467 exact=0.9467399775981903
+  policies iid:3e-3|1|codes+il|0.25|density: same=False pred=0.1757/0.18569990992546048 acc=0.9453 exact=0.9467399775981903
+  policies iid:3e-3|1|codes+il|0.5|greedy_mckp: same=True pred=0.1919/0.19189988672733282 acc=0.9485 exact=0.9485299736261368
+  policies iid:3e-3|1|codes+il|0.5|density: same=False pred=0.1844/0.19189988672733282 acc=0.9490 exact=0.9485299736261368
+  policies iid:3e-3|1|codes+il|1.0|greedy_mckp: same=True pred=0.1934/0.19339988231658906 acc=0.9488 exact=0.9487899750471115
+  policies iid:3e-3|1|codes+il|1.0|density: same=False pred=0.1874/0.19339988231658906 acc=0.9491 exact=0.9487899750471115
+  policies iid:3e-3|1|codes+il|1.5|greedy_mckp: same=True pred=0.1936/0.19364987611770595 acc=0.9491 exact=0.9491399705410004
+  policies iid:3e-3|1|codes+il|1.5|density: same=False pred=0.1888/0.19364987611770595 acc=0.9492 exact=0.9491399705410004
+  policies iid:3e-3|1|codes+il|2.0|greedy_mckp: same=True pred=0.1936/0.19364987611770595 acc=0.9491 exact=0.9491399705410004
+  policies iid:3e-3|1|codes+il|2.0|density: same=False pred=0.1891/0.19364987611770595 acc=0.9496 exact=0.9491399705410004
+  policies iid:3e-3|1|codes|0.25|greedy_mckp: same=False pred=0.1753/0.1754999488592145 acc=0.9459 exact=0.9454699724912643
+  policies iid:3e-3|1|codes|0.25|density: same=False pred=0.1702/0.1754999488592145 acc=0.9449 exact=0.9454699724912643
+  policies iid:3e-3|1|codes|0.5|greedy_mckp: same=True pred=0.1828/0.18279990553855857 acc=0.9489 exact=0.9488699734210968
+  policies iid:3e-3|1|codes|0.5|density: same=False pred=0.1797/0.18279990553855857 acc=0.9486 exact=0.9488699734210968
+  policies iid:3e-3|1|codes|1.0|greedy_mckp: same=False pred=0.1837/0.18399989306926684 acc=0.9488 exact=0.9487299710512161
+  policies iid:3e-3|1|codes|1.0|density: same=False pred=0.1825/0.18399989306926684 acc=0.9488 exact=0.9487299710512161
+  policies iid:3e-3|1|codes|1.5|greedy_mckp: same=True pred=0.1842/0.1842498987913127 acc=0.9487 exact=0.9487499803304672
+  policies iid:3e-3|1|codes|1.5|density: same=False pred=0.1834/0.1842498987913127 acc=0.9490 exact=0.9487499803304672
+  policies iid:3e-3|1|codes|2.0|greedy_mckp: same=True pred=0.1842/0.1842498987913127 acc=0.9487 exact=0.9487499803304672
+  policies iid:3e-3|1|codes|2.0|density: same=False pred=0.1834/0.1842498987913127 acc=0.9490 exact=0.9487499803304672
+  policies iid:3e-3|2|codes+il|0.25|greedy_mckp: same=True pred=0.2003/0.2003499671816827 acc=0.9469 exact=0.946919971704483
+  policies iid:3e-3|2|codes+il|0.25|density: same=False pred=0.1873/0.2003499671816827 acc=0.9438 exact=0.946919971704483
+  policies iid:3e-3|2|codes+il|0.5|greedy_mckp: same=True pred=0.2081/0.20809995085001004 acc=0.9493 exact=0.9492599755525589
+  policies iid:3e-3|2|codes+il|0.5|density: same=False pred=0.2002/0.20809995085001004 acc=0.9495 exact=0.9492599755525589
+  policies iid:3e-3|2|codes+il|1.0|greedy_mckp: same=False pred=0.2101/0.21074995547533054 acc=0.9494 exact=0.9495599806308747
+  policies iid:3e-3|2|codes+il|1.0|density: same=False pred=0.2033/0.21074995547533054 acc=0.9498 exact=0.9495599806308747
+  policies iid:3e-3|2|codes+il|1.5|greedy_mckp: same=True pred=0.2115/0.21154994219541562 acc=0.9495 exact=0.949499973654747
+  policies iid:3e-3|2|codes+il|1.5|density: same=False pred=0.2055/0.21154994219541562 acc=0.9501 exact=0.949499973654747
+  policies iid:3e-3|2|codes+il|2.0|greedy_mckp: same=True pred=0.2120/0.21199993789196026 acc=0.9496 exact=0.9495899707078934
+  policies iid:3e-3|2|codes+il|2.0|density: same=False pred=0.2060/0.21199993789196026 acc=0.9504 exact=0.9495899707078934
+  policies iid:3e-3|2|codes|0.25|greedy_mckp: same=True pred=0.1856/0.18560002446174617 acc=0.9458 exact=0.9458399742841721
+  policies iid:3e-3|2|codes|0.25|density: same=False pred=0.1765/0.18560002446174617 acc=0.9424 exact=0.9458399742841721
+  policies iid:3e-3|2|codes|0.5|greedy_mckp: same=True pred=0.1904/0.1904000312089919 acc=0.9468 exact=0.9468399852514267
+  policies iid:3e-3|2|codes|0.5|density: same=False pred=0.1858/0.1904000312089919 acc=0.9485 exact=0.9468399852514267
+  policies iid:3e-3|2|codes|1.0|greedy_mckp: same=True pred=0.1918/0.19175002276897418 acc=0.9476 exact=0.9475899845361709
+  policies iid:3e-3|2|codes|1.0|density: same=False pred=0.1882/0.19175002276897418 acc=0.9490 exact=0.9475899845361709
+  policies iid:3e-3|2|codes|1.5|greedy_mckp: same=True pred=0.1921/0.192050029337406 acc=0.9479 exact=0.9479399740695953
+  policies iid:3e-3|2|codes|1.5|density: same=False pred=0.1894/0.192050029337406 acc=0.9494 exact=0.9479399740695953
+  policies iid:3e-3|2|codes|2.0|greedy_mckp: same=True pred=0.1921/0.192050029337406 acc=0.9479 exact=0.9479399740695953
+  policies iid:3e-3|2|codes|2.0|density: same=False pred=0.1894/0.192050029337406 acc=0.9494 exact=0.9479399740695953
+  policies iid:3e-3|3|codes+il|0.25|greedy_mckp: same=True pred=0.1572/0.15720005035400436 acc=0.9476 exact=0.9475699722766876
+  policies iid:3e-3|3|codes+il|0.25|density: same=False pred=0.1479/0.15720005035400436 acc=0.9471 exact=0.9475699722766876
+  policies iid:3e-3|3|codes+il|0.5|greedy_mckp: same=True pred=0.1648/0.1647500365972525 acc=0.9495 exact=0.949459969997406
+  policies iid:3e-3|3|codes+il|0.5|density: same=False pred=0.1565/0.1647500365972525 acc=0.9495 exact=0.949459969997406
+  policies iid:3e-3|3|codes+il|1.0|greedy_mckp: same=True pred=0.1674/0.16740003526210862 acc=0.9498 exact=0.949789971113205
+  policies iid:3e-3|3|codes+il|1.0|density: same=False pred=0.1596/0.16740003526210862 acc=0.9498 exact=0.949789971113205
+  policies iid:3e-3|3|codes+il|1.5|greedy_mckp: same=True pred=0.1678/0.16780002713203507 acc=0.9497 exact=0.9497499734163284
+  policies iid:3e-3|3|codes+il|1.5|density: same=False pred=0.1620/0.16780002713203507 acc=0.9505 exact=0.9497499734163284
+  policies iid:3e-3|3|codes+il|2.0|greedy_mckp: same=True pred=0.1678/0.16780002713203507 acc=0.9497 exact=0.9497499734163284
+  policies iid:3e-3|3|codes+il|2.0|density: same=False pred=0.1626/0.16780002713203507 acc=0.9504 exact=0.9497499734163284
+  policies iid:3e-3|3|codes|0.25|greedy_mckp: same=True pred=0.1521/0.152050027251244 acc=0.9474 exact=0.947449979186058
+  policies iid:3e-3|3|codes|0.25|density: same=False pred=0.1470/0.152050027251244 acc=0.9473 exact=0.947449979186058
+  policies iid:3e-3|3|codes|0.5|greedy_mckp: same=False pred=0.1598/0.15985003411769927 acc=0.9495 exact=0.9498499780893326
+  policies iid:3e-3|3|codes|0.5|density: same=False pred=0.1543/0.15985003411769927 acc=0.9493 exact=0.9498499780893326
+  policies iid:3e-3|3|codes|1.0|greedy_mckp: same=True pred=0.1627/0.16265004277229378 acc=0.9506 exact=0.9505599766969681
+  policies iid:3e-3|3|codes|1.0|density: same=False pred=0.1568/0.16265004277229378 acc=0.9498 exact=0.9505599766969681
+  policies iid:3e-3|3|codes|1.5|greedy_mckp: same=True pred=0.1627/0.16265004277229378 acc=0.9506 exact=0.9505599766969681
+  policies iid:3e-3|3|codes|1.5|density: same=False pred=0.1584/0.16265004277229378 acc=0.9503 exact=0.9505599766969681
+  policies iid:3e-3|3|codes|2.0|greedy_mckp: same=True pred=0.1627/0.16265004277229378 acc=0.9506 exact=0.9505599766969681
+  policies iid:3e-3|3|codes|2.0|density: same=False pred=0.1587/0.16265004277229378 acc=0.9503 exact=0.9505599766969681
+  policies iid:3e-3|4|codes+il|0.25|greedy_mckp: same=False pred=0.1909/0.19145002365112285 acc=0.9461 exact=0.9470399796962738
+  policies iid:3e-3|4|codes+il|0.25|density: same=False pred=0.1771/0.19145002365112285 acc=0.9444 exact=0.9470399796962738
+  policies iid:3e-3|4|codes+il|0.5|greedy_mckp: same=True pred=0.1982/0.19815002381801589 acc=0.9485 exact=0.9485199719667434
+  policies iid:3e-3|4|codes+il|0.5|density: same=False pred=0.1846/0.19815002381801589 acc=0.9495 exact=0.9485199719667434
+  policies iid:3e-3|4|codes+il|1.0|greedy_mckp: same=True pred=0.1998/0.19975002110004408 acc=0.9489 exact=0.9488599687814713
+  policies iid:3e-3|4|codes+il|1.0|density: same=False pred=0.1883/0.19975002110004408 acc=0.9498 exact=0.9488599687814713
+  policies iid:3e-3|4|codes+il|1.5|greedy_mckp: same=True pred=0.2002/0.20015001595020276 acc=0.9487 exact=0.9487199693918228
+[2026-12-18 16:37:01] pushed (running)
+  policies iid:3e-3|4|codes+il|1.5|density: same=False pred=0.1895/0.20015001595020276 acc=0.9502 exact=0.9487199693918228
+  policies iid:3e-3|4|codes+il|2.0|greedy_mckp: same=True pred=0.2002/0.20015001595020276 acc=0.9487 exact=0.9487199693918228
+  policies iid:3e-3|4|codes+il|2.0|density: same=False pred=0.1895/0.20015001595020276 acc=0.9502 exact=0.9487199693918228
+  policies iid:3e-3|4|codes|0.25|greedy_mckp: same=True pred=0.1900/0.19004999101161957 acc=0.9478 exact=0.9477899730205536
+  policies iid:3e-3|4|codes|0.25|density: same=False pred=0.1804/0.19004999101161957 acc=0.9444 exact=0.9477899730205536
+  policies iid:3e-3|4|codes|0.5|greedy_mckp: same=False pred=0.1963/0.19654998183250422 acc=0.9494 exact=0.9491899758577347
+  policies iid:3e-3|4|codes|0.5|density: same=False pred=0.1900/0.19654998183250422 acc=0.9493 exact=0.9491899758577347
+  policies iid:3e-3|4|codes|1.0|greedy_mckp: same=True pred=0.1984/0.19839997887611388 acc=0.9496 exact=0.9496499687433243
+  policies iid:3e-3|4|codes|1.0|density: same=False pred=0.1936/0.19839997887611388 acc=0.9498 exact=0.9496499687433243
+  policies iid:3e-3|4|codes|1.5|greedy_mckp: same=True pred=0.1984/0.19844999313354483 acc=0.9494 exact=0.9494399756193161
+  policies iid:3e-3|4|codes|1.5|density: same=False pred=0.1949/0.19844999313354483 acc=0.9500 exact=0.9494399756193161
+  policies iid:3e-3|4|codes|2.0|greedy_mckp: same=True pred=0.1984/0.19844999313354483 acc=0.9494 exact=0.9494399756193161
+  policies iid:3e-3|4|codes|2.0|density: same=False pred=0.1949/0.19844999313354483 acc=0.9500 exact=0.9494399756193161
+total 893s
+[2026-12-18 16:37:27] pushed (after policies rc=0)
+P0 = {'search': 0.9500000476837158, 'selection': 0.9497999548912048, 'heldout': 0.9513999819755554}; reference P0 = {'search': 0.9500000476837158, 'selection': 0.9497999548912048, 'heldout': 0.9513999819755554}
+  uniform100 iid:3e-3|none: acc=0.7748 sd=0.0766
+  uniform100 iid:3e-3|parity: acc=0.3362 sd=0.0757
+  uniform100 iid:3e-3|secded: acc=0.9413 sd=0.0053
+  uniform100 iid:3e-3|secded_il4: acc=0.9398 sd=0.0092
+  uniform100 iid:3e-3|dected: acc=0.9503 sd=0.0015
+  uniform100 iid:3e-3|dected_il4: acc=0.9505 sd=0.0011
+  uniform100 burst0.15:3e-3|none: acc=0.8070 sd=0.0782
+  uniform100 burst0.15:3e-3|parity: acc=0.5209 sd=0.1042
+  uniform100 burst0.15:3e-3|secded: acc=0.9254 sd=0.0202
+  uniform100 burst0.15:3e-3|secded_il4: acc=0.9394 sd=0.0115
+  uniform100 burst0.15:3e-3|dected: acc=0.9437 sd=0.0046
+  uniform100 burst0.15:3e-3|dected_il4: acc=0.9504 sd=0.0013
+  uniform100 burst0.30:3e-3|none: acc=0.8356 sd=0.0595
+  uniform100 burst0.30:3e-3|parity: acc=0.6675 sd=0.1022
+  uniform100 burst0.30:3e-3|secded: acc=0.9044 sd=0.0314
+  uniform100 burst0.30:3e-3|secded_il4: acc=0.9393 sd=0.0107
+  uniform100 burst0.30:3e-3|dected: acc=0.9371 sd=0.0122
+  uniform100 burst0.30:3e-3|dected_il4: acc=0.9504 sd=0.0009
+  uniform100 burst0.45:3e-3|none: acc=0.8546 sd=0.0431
+  uniform100 burst0.45:3e-3|parity: acc=0.7656 sd=0.0872
+  uniform100 burst0.45:3e-3|secded: acc=0.8888 sd=0.0376
+  uniform100 burst0.45:3e-3|secded_il4: acc=0.9403 sd=0.0098
+  uniform100 burst0.45:3e-3|dected: acc=0.9330 sd=0.0174
+  uniform100 burst0.45:3e-3|dected_il4: acc=0.9505 sd=0.0012
+  uniform100 burst0.60:3e-3|none: acc=0.8600 sd=0.0467
+[2026-12-18 16:52:02] pushed (running)
+  uniform100 burst0.60:3e-3|parity: acc=0.8248 sd=0.0569
+  uniform100 burst0.60:3e-3|secded: acc=0.8717 sd=0.0391
+  uniform100 burst0.60:3e-3|secded_il4: acc=0.9404 sd=0.0085
+  uniform100 burst0.60:3e-3|dected: acc=0.9300 sd=0.0124
+  uniform100 burst0.60:3e-3|dected_il4: acc=0.9503 sd=0.0015
+  uniform100 burst0.30:1e-3|none: acc=0.9340 sd=0.0069
+  uniform100 burst0.30:1e-3|parity: acc=0.9187 sd=0.0207
+  uniform100 burst0.30:1e-3|secded: acc=0.9427 sd=0.0074
+  uniform100 burst0.30:1e-3|secded_il4: acc=0.9501 sd=0.0014
+  uniform100 burst0.30:1e-3|dected: acc=0.9475 sd=0.0071
+  uniform100 burst0.30:1e-3|dected_il4: acc=0.9513 sd=0.0004
+total 1228s
+[2026-12-18 16:57:58] pushed (after uniform100 rc=0)
+P0 = {'search': 0.9500000476837158, 'selection': 0.9497999548912048, 'heldout': 0.9513999819755554}; reference P0 = {'search': 0.9500000476837158, 'selection': 0.9497999548912048, 'heldout': 0.9513999819755554}
+  guard burst0.30_reload:3e-3|0|codes+il|0.25|mckp_refine: pick=policy acc=0.9458 (policy 0.9458)
+  guard burst0.30_reload:3e-3|0|codes+il|0.5|mckp_refine: pick=policy acc=0.9459 (policy 0.9459)
+  guard burst0.30_reload:3e-3|0|codes+il|1.0|mckp_refine: pick=secded_il4 acc=0.9497 (policy 0.9464)
+  guard burst0.30_reload:3e-3|0|codes+il|1.5|mckp_refine: pick=secded_il4 acc=0.9497 (policy 0.9464)
+  guard burst0.30_reload:3e-3|0|codes+il|2.0|mckp_refine: pick=dected_il4 acc=0.9512 (policy 0.9464)
+  guard burst0.30_reload:3e-3|0|codes|0.25|mckp_refine: pick=policy acc=0.9436 (policy 0.9436)
+  guard burst0.30_reload:3e-3|0|codes|0.5|mckp_refine: pick=policy acc=0.9443 (policy 0.9443)
+  guard burst0.30_reload:3e-3|0|codes|1.0|mckp_refine: pick=policy acc=0.9444 (policy 0.9444)
+  guard burst0.30_reload:3e-3|0|codes|1.5|mckp_refine: pick=policy acc=0.9446 (policy 0.9446)
+  guard burst0.30_reload:3e-3|0|codes|2.0|mckp_refine: pick=dected acc=0.9456 (policy 0.9446)
+  guard burst0.30_reload:3e-3|1|codes+il|0.25|mckp_refine: pick=policy acc=0.9477 (policy 0.9477)
+  guard burst0.30_reload:3e-3|1|codes+il|0.5|mckp_refine: pick=policy acc=0.9495 (policy 0.9495)
+  guard burst0.30_reload:3e-3|1|codes+il|1.0|mckp_refine: pick=secded_il4 acc=0.9497 (policy 0.9490)
+  guard burst0.30_reload:3e-3|1|codes+il|1.5|mckp_refine: pick=secded_il4 acc=0.9497 (policy 0.9489)
+  guard burst0.30_reload:3e-3|1|codes+il|2.0|mckp_refine: pick=dected_il4 acc=0.9512 (policy 0.9489)
+  guard burst0.30_reload:3e-3|1|codes|0.25|mckp_refine: pick=policy acc=0.9423 (policy 0.9423)
+  guard burst0.30_reload:3e-3|1|codes|0.5|mckp_refine: pick=policy acc=0.9437 (policy 0.9437)
+  guard burst0.30_reload:3e-3|1|codes|1.0|mckp_refine: pick=policy acc=0.9439 (policy 0.9439)
+  guard burst0.30_reload:3e-3|1|codes|1.5|mckp_refine: pick=policy acc=0.9437 (policy 0.9437)
+  guard burst0.30_reload:3e-3|1|codes|2.0|mckp_refine: pick=dected acc=0.9456 (policy 0.9433)
+  guard burst0.30_reload:3e-3|2|codes+il|0.25|mckp_refine: pick=policy acc=0.9466 (policy 0.9466)
+  guard burst0.30_reload:3e-3|2|codes+il|0.5|mckp_refine: pick=policy acc=0.9475 (policy 0.9475)
+  guard burst0.30_reload:3e-3|2|codes+il|1.0|mckp_refine: pick=secded_il4 acc=0.9497 (policy 0.9472)
+  guard burst0.30_reload:3e-3|2|codes+il|1.5|mckp_refine: pick=secded_il4 acc=0.9497 (policy 0.9471)
+  guard burst0.30_reload:3e-3|2|codes+il|2.0|mckp_refine: pick=dected_il4 acc=0.9512 (policy 0.9471)
+  guard burst0.30_reload:3e-3|2|codes|0.25|mckp_refine: pick=policy acc=0.9422 (policy 0.9422)
+  guard burst0.30_reload:3e-3|2|codes|0.5|mckp_refine: pick=policy acc=0.9429 (policy 0.9429)
+  guard burst0.30_reload:3e-3|2|codes|1.0|mckp_refine: pick=secded acc=0.9404 (policy 0.9440)
+  guard burst0.30_reload:3e-3|2|codes|1.5|mckp_refine: pick=secded acc=0.9404 (policy 0.9437)
+  guard burst0.30_reload:3e-3|2|codes|2.0|mckp_refine: pick=dected acc=0.9456 (policy 0.9437)
+  guard burst0.60_reload:3e-3|0|codes+il|0.25|mckp_refine: pick=policy acc=0.9479 (policy 0.9479)
+  guard burst0.60_reload:3e-3|0|codes+il|0.5|mckp_refine: pick=policy acc=0.9479 (policy 0.9479)
+  guard burst0.60_reload:3e-3|0|codes+il|1.0|mckp_refine: pick=secded_il4 acc=0.9501 (policy 0.9488)
+  guard burst0.60_reload:3e-3|0|codes+il|1.5|mckp_refine: pick=secded_il4 acc=0.9501 (policy 0.9483)
+  guard burst0.60_reload:3e-3|0|codes+il|2.0|mckp_refine: pick=secded_il4 acc=0.9501 (policy 0.9483)
+  guard burst0.60_reload:3e-3|0|codes|0.25|mckp_refine: pick=policy acc=0.9380 (policy 0.9380)
+  guard burst0.60_reload:3e-3|0|codes|0.5|mckp_refine: pick=policy acc=0.9394 (policy 0.9394)
+  guard burst0.60_reload:3e-3|0|codes|1.0|mckp_refine: pick=policy acc=0.9389 (policy 0.9389)
+  guard burst0.60_reload:3e-3|0|codes|1.5|mckp_refine: pick=secded acc=0.9384 (policy 0.9392)
+  guard burst0.60_reload:3e-3|0|codes|2.0|mckp_refine: pick=dected acc=0.9382 (policy 0.9392)
+  guard burst0.60_reload:3e-3|1|codes+il|0.25|mckp_refine: pick=policy acc=0.9491 (policy 0.9491)
+  guard burst0.60_reload:3e-3|1|codes+il|0.5|mckp_refine: pick=policy acc=0.9489 (policy 0.9489)
+  guard burst0.60_reload:3e-3|1|codes+il|1.0|mckp_refine: pick=secded_il4 acc=0.9501 (policy 0.9492)
+  guard burst0.60_reload:3e-3|1|codes+il|1.5|mckp_refine: pick=secded_il4 acc=0.9501 (policy 0.9489)
+  guard burst0.60_reload:3e-3|1|codes+il|2.0|mckp_refine: pick=secded_il4 acc=0.9501 (policy 0.9489)
+  guard burst0.60_reload:3e-3|1|codes|0.25|mckp_refine: pick=policy acc=0.9364 (policy 0.9364)
+  guard burst0.60_reload:3e-3|1|codes|0.5|mckp_refine: pick=policy acc=0.9366 (policy 0.9366)
+  guard burst0.60_reload:3e-3|1|codes|1.0|mckp_refine: pick=policy acc=0.9372 (policy 0.9372)
+  guard burst0.60_reload:3e-3|1|codes|1.5|mckp_refine: pick=policy acc=0.9366 (policy 0.9366)
+  guard burst0.60_reload:3e-3|1|codes|2.0|mckp_refine: pick=dected acc=0.9382 (policy 0.9366)
+  guard burst0.60_reload:3e-3|2|codes+il|0.25|mckp_refine: pick=policy acc=0.9488 (policy 0.9488)
+  guard burst0.60_reload:3e-3|2|codes+il|0.5|mckp_refine: pick=policy acc=0.9487 (policy 0.9487)
+  guard burst0.60_reload:3e-3|2|codes+il|1.0|mckp_refine: pick=secded_il4 acc=0.9501 (policy 0.9487)
+  guard burst0.60_reload:3e-3|2|codes+il|1.5|mckp_refine: pick=secded_il4 acc=0.9501 (policy 0.9487)
+  guard burst0.60_reload:3e-3|2|codes+il|2.0|mckp_refine: pick=secded_il4 acc=0.9501 (policy 0.9487)
+  guard burst0.60_reload:3e-3|2|codes|0.25|mckp_refine: pick=policy acc=0.9351 (policy 0.9351)
+  guard burst0.60_reload:3e-3|2|codes|0.5|mckp_refine: pick=policy acc=0.9360 (policy 0.9360)
+  guard burst0.60_reload:3e-3|2|codes|1.0|mckp_refine: pick=secded acc=0.9384 (policy 0.9359)
+  guard burst0.60_reload:3e-3|2|codes|1.5|mckp_refine: pick=policy acc=0.9362 (policy 0.9362)
+  guard burst0.60_reload:3e-3|2|codes|2.0|mckp_refine: pick=dected acc=0.9382 (policy 0.9362)
+  guard iid_reload:3e-3|0|codes+il|0.25|mckp_refine: pick=policy acc=0.9485 (policy 0.9485)
+  guard iid_reload:3e-3|0|codes+il|0.5|mckp_refine: pick=policy acc=0.9494 (policy 0.9494)
+  guard iid_reload:3e-3|0|codes+il|1.0|mckp_refine: pick=policy acc=0.9494 (policy 0.9494)
+  guard iid_reload:3e-3|0|codes+il|1.5|mckp_refine: pick=policy acc=0.9494 (policy 0.9494)
+  guard iid_reload:3e-3|0|codes+il|2.0|mckp_refine: pick=dected_il4 acc=0.9513 (policy 0.9494)
+  guard iid_reload:3e-3|0|codes|0.25|mckp_refine: pick=policy acc=0.9497 (policy 0.9497)
+  guard iid_reload:3e-3|0|codes|0.5|mckp_refine: pick=policy acc=0.9501 (policy 0.9501)
+  guard iid_reload:3e-3|0|codes|1.0|mckp_refine: pick=policy acc=0.9502 (policy 0.9502)
+  guard iid_reload:3e-3|0|codes|1.5|mckp_refine: pick=policy acc=0.9502 (policy 0.9502)
+  guard iid_reload:3e-3|0|codes|2.0|mckp_refine: pick=dected acc=0.9513 (policy 0.9502)
+  guard iid_reload:3e-3|1|codes+il|0.25|mckp_refine: pick=policy acc=0.9493 (policy 0.9493)
+  guard iid_reload:3e-3|1|codes+il|0.5|mckp_refine: pick=policy acc=0.9498 (policy 0.9498)
+  guard iid_reload:3e-3|1|codes+il|1.0|mckp_refine: pick=secded_il2 acc=0.9503 (policy 0.9499)
+  guard iid_reload:3e-3|1|codes+il|1.5|mckp_refine: pick=secded_il2 acc=0.9503 (policy 0.9499)
+  guard iid_reload:3e-3|1|codes+il|2.0|mckp_refine: pick=dected_il4 acc=0.9513 (policy 0.9499)
+  guard iid_reload:3e-3|1|codes|0.25|mckp_refine: pick=policy acc=0.9492 (policy 0.9492)
+  guard iid_reload:3e-3|1|codes|0.5|mckp_refine: pick=policy acc=0.9496 (policy 0.9496)
+  guard iid_reload:3e-3|1|codes|1.0|mckp_refine: pick=secded acc=0.9505 (policy 0.9495)
+  guard iid_reload:3e-3|1|codes|1.5|mckp_refine: pick=secded acc=0.9505 (policy 0.9501)
+  guard iid_reload:3e-3|1|codes|2.0|mckp_refine: pick=dected acc=0.9513 (policy 0.9501)
+  guard iid_reload:3e-3|2|codes+il|0.25|mckp_refine: pick=policy acc=0.9498 (policy 0.9498)
+  guard iid_reload:3e-3|2|codes+il|0.5|mckp_refine: pick=policy acc=0.9497 (policy 0.9497)
+  guard iid_reload:3e-3|2|codes+il|1.0|mckp_refine: pick=policy acc=0.9498 (policy 0.9498)
+  guard iid_reload:3e-3|2|codes+il|1.5|mckp_refine: pick=policy acc=0.9498 (policy 0.9498)
+  guard iid_reload:3e-3|2|codes+il|2.0|mckp_refine: pick=dected_il4 acc=0.9513 (policy 0.9498)
+  guard iid_reload:3e-3|2|codes|0.25|mckp_refine: pick=policy acc=0.9489 (policy 0.9489)
+  guard iid_reload:3e-3|2|codes|0.5|mckp_refine: pick=policy acc=0.9488 (policy 0.9488)
+  guard iid_reload:3e-3|2|codes|1.0|mckp_refine: pick=policy acc=0.9500 (policy 0.9500)
+  guard iid_reload:3e-3|2|codes|1.5|mckp_refine: pick=policy acc=0.9500 (policy 0.9500)
+  guard iid_reload:3e-3|2|codes|2.0|mckp_refine: pick=dected acc=0.9513 (policy 0.9500)
+  guard burst0.30:3e-3|0|codes|0.5|greedy: pick=policy acc=0.9230 (policy 0.9230)
+  guard burst0.30:3e-3|0|codes|1.0|greedy: pick=policy acc=0.9230 (policy 0.9230)
+  guard burst0.30:3e-3|0|codes+il|1.0|greedy: pick=secded_il4 acc=0.9379 (policy 0.9229)
+  guard burst0.30:3e-3|0|codes|0.5|ga: pick=policy acc=0.9283 (policy 0.9283)
+  guard burst0.30:3e-3|0|codes|1.0|ga: pick=policy acc=0.9310 (policy 0.9310)
+  guard burst0.30:3e-3|0|codes+il|1.0|ga: pick=policy acc=0.9469 (policy 0.9469)
+  guard burst0.30:3e-3|0|codes|0.5|cem: pick=policy acc=0.9283 (policy 0.9283)
+  guard burst0.30:3e-3|0|codes|1.0|cem: pick=policy acc=0.9282 (policy 0.9282)
+  guard burst0.30:3e-3|0|codes+il|1.0|cem: pick=policy acc=0.9490 (policy 0.9490)
+  guard burst0.30:3e-3|0|codes|0.5|qmix: pick=policy acc=0.8932 (policy 0.8932)
+  guard burst0.30:3e-3|0|codes|1.0|qmix: pick=policy acc=0.9320 (policy 0.9320)
+  guard burst0.30:3e-3|0|codes+il|1.0|qmix: pick=policy acc=0.9447 (policy 0.9447)
+  guard burst0.30:3e-3|0|codes|0.5|vdn: pick=policy acc=0.9287 (policy 0.9287)
+  guard burst0.30:3e-3|0|codes|1.0|vdn: pick=policy acc=0.9329 (policy 0.9329)
+  guard burst0.30:3e-3|0|codes+il|1.0|vdn: pick=policy acc=0.9447 (policy 0.9447)
+  guard burst0.30:3e-3|1|codes|0.5|greedy: pick=policy acc=0.9098 (policy 0.9098)
+  guard burst0.30:3e-3|1|codes|1.0|greedy: pick=secded acc=0.9035 (policy 0.9098)
+  guard burst0.30:3e-3|1|codes+il|1.0|greedy: pick=secded_il4 acc=0.9379 (policy 0.9171)
+  guard burst0.30:3e-3|1|codes|0.5|ga: pick=policy acc=0.9208 (policy 0.9208)
+  guard burst0.30:3e-3|1|codes|1.0|ga: pick=policy acc=0.9282 (policy 0.9282)
+  guard burst0.30:3e-3|1|codes+il|1.0|ga: pick=policy acc=0.9450 (policy 0.9450)
+  guard burst0.30:3e-3|1|codes|0.5|cem: pick=policy acc=0.9270 (policy 0.9270)
+  guard burst0.30:3e-3|1|codes|1.0|cem: pick=policy acc=0.9301 (policy 0.9301)
+  guard burst0.30:3e-3|1|codes+il|1.0|cem: pick=policy acc=0.9462 (policy 0.9462)
+  guard burst0.30:3e-3|1|codes|0.5|qmix: pick=policy acc=0.9202 (policy 0.9202)
+  guard burst0.30:3e-3|1|codes|1.0|qmix: pick=policy acc=0.9277 (policy 0.9277)
+  guard burst0.30:3e-3|1|codes+il|1.0|qmix: pick=secded_il4 acc=0.9379 (policy 0.9337)
+  guard burst0.30:3e-3|1|codes|0.5|vdn: pick=policy acc=0.9238 (policy 0.9238)
+  guard burst0.30:3e-3|1|codes|1.0|vdn: pick=policy acc=0.9311 (policy 0.9311)
+  guard burst0.30:3e-3|1|codes+il|1.0|vdn: pick=policy acc=0.9494 (policy 0.9494)
+  guard burst0.30:3e-3|2|codes|0.5|greedy: pick=policy acc=0.8336 (policy 0.8336)
+  guard burst0.30:3e-3|2|codes|1.0|greedy: pick=secded acc=0.9035 (policy 0.8336)
+  guard burst0.30:3e-3|2|codes+il|1.0|greedy: pick=secded_il4 acc=0.9379 (policy 0.8335)
+  guard burst0.30:3e-3|2|codes|0.5|ga: pick=policy acc=0.9293 (policy 0.9293)
+  guard burst0.30:3e-3|2|codes|1.0|ga: pick=policy acc=0.9270 (policy 0.9270)
+  guard burst0.30:3e-3|2|codes+il|1.0|ga: pick=policy acc=0.9472 (policy 0.9472)
+  guard burst0.30:3e-3|2|codes|0.5|cem: pick=policy acc=0.9279 (policy 0.9279)
+  guard burst0.30:3e-3|2|codes|1.0|cem: pick=policy acc=0.9289 (policy 0.9289)
+  guard burst0.30:3e-3|2|codes+il|1.0|cem: pick=policy acc=0.9442 (policy 0.9442)
+  guard burst0.30:3e-3|2|codes|0.5|qmix: pick=policy acc=0.9190 (policy 0.9190)
+  guard burst0.30:3e-3|2|codes|1.0|qmix: pick=policy acc=0.9292 (policy 0.9292)
+  guard burst0.30:3e-3|2|codes+il|1.0|qmix: pick=secded_il4 acc=0.9379 (policy 0.9387)
+  guard burst0.30:3e-3|2|codes|0.5|vdn: pick=policy acc=0.9251 (policy 0.9251)
+  guard burst0.30:3e-3|2|codes|1.0|vdn: pick=policy acc=0.9278 (policy 0.9278)
+  guard burst0.30:3e-3|2|codes+il|1.0|vdn: pick=secded_il4 acc=0.9379 (policy 0.9378)
+  guard burst0.30:3e-3|3|codes|0.5|greedy: pick=policy acc=0.8994 (policy 0.8994)
+  guard burst0.30:3e-3|3|codes|1.0|greedy: pick=secded acc=0.9035 (policy 0.8994)
+  guard burst0.30:3e-3|3|codes+il|1.0|greedy: pick=secded_il4 acc=0.9378 (policy 0.9001)
+  guard burst0.30:3e-3|3|codes|0.5|ga: pick=policy acc=0.9256 (policy 0.9256)
+  guard burst0.30:3e-3|3|codes|1.0|ga: pick=policy acc=0.9296 (policy 0.9296)
+  guard burst0.30:3e-3|3|codes+il|1.0|ga: pick=policy acc=0.9478 (policy 0.9478)
+  guard burst0.30:3e-3|3|codes|0.5|cem: pick=policy acc=0.9326 (policy 0.9326)
+  guard burst0.30:3e-3|3|codes|1.0|cem: pick=policy acc=0.9356 (policy 0.9356)
+  guard burst0.30:3e-3|3|codes+il|1.0|cem: pick=policy acc=0.9473 (policy 0.9473)
+  guard burst0.30:3e-3|3|codes|0.5|qmix: pick=policy acc=0.9320 (policy 0.9320)
+  guard burst0.30:3e-3|3|codes|1.0|qmix: pick=policy acc=0.9329 (policy 0.9329)
+  guard burst0.30:3e-3|3|codes+il|1.0|qmix: pick=policy acc=0.9377 (policy 0.9377)
+  guard burst0.30:3e-3|3|codes|0.5|vdn: pick=policy acc=0.9320 (policy 0.9320)
+  guard burst0.30:3e-3|3|codes|1.0|vdn: pick=policy acc=0.9329 (policy 0.9329)
+  guard burst0.30:3e-3|3|codes+il|1.0|vdn: pick=policy acc=0.9419 (policy 0.9419)
+  guard burst0.30:3e-3|4|codes|0.5|greedy: pick=policy acc=0.9077 (policy 0.9077)
+  guard burst0.30:3e-3|4|codes|1.0|greedy: pick=secded acc=0.9035 (policy 0.9077)
+  guard burst0.30:3e-3|4|codes+il|1.0|greedy: pick=secded_il4 acc=0.9378 (policy 0.9178)
+  guard burst0.30:3e-3|4|codes|0.5|ga: pick=policy acc=0.9225 (policy 0.9225)
+  guard burst0.30:3e-3|4|codes|1.0|ga: pick=policy acc=0.9286 (policy 0.9286)
+  guard burst0.30:3e-3|4|codes+il|1.0|ga: pick=policy acc=0.9481 (policy 0.9481)
+  guard burst0.30:3e-3|4|codes|0.5|cem: pick=policy acc=0.9283 (policy 0.9283)
+  guard burst0.30:3e-3|4|codes|1.0|cem: pick=policy acc=0.9294 (policy 0.9294)
+  guard burst0.30:3e-3|4|codes+il|1.0|cem: pick=policy acc=0.9483 (policy 0.9483)
+  guard burst0.30:3e-3|4|codes|0.5|qmix: pick=policy acc=0.9320 (policy 0.9320)
+  guard burst0.30:3e-3|4|codes|1.0|qmix: pick=policy acc=0.9329 (policy 0.9329)
+  guard burst0.30:3e-3|4|codes+il|1.0|qmix: pick=policy acc=0.9405 (policy 0.9405)
+  guard burst0.30:3e-3|4|codes|0.5|vdn: pick=policy acc=0.9320 (policy 0.9320)
+  guard burst0.30:3e-3|4|codes|1.0|vdn: pick=policy acc=0.9329 (policy 0.9329)
+  guard burst0.30:3e-3|4|codes+il|1.0|vdn: pick=policy acc=0.9495 (policy 0.9495)
+  guard burst0.60:3e-3|0|codes|0.5|greedy: pick=policy acc=0.8965 (policy 0.8965)
+  guard burst0.60:3e-3|0|codes|1.0|greedy: pick=policy acc=0.8965 (policy 0.8965)
+  guard burst0.60:3e-3|0|codes+il|1.0|greedy: pick=secded_il4 acc=0.9403 (policy 0.9092)
+  guard burst0.60:3e-3|0|codes|0.5|ga: pick=policy acc=0.9139 (policy 0.9139)
+  guard burst0.60:3e-3|0|codes|1.0|ga: pick=policy acc=0.9193 (policy 0.9193)
+  guard burst0.60:3e-3|0|codes+il|1.0|ga: pick=policy acc=0.9463 (policy 0.9463)
+  guard burst0.60:3e-3|0|codes|0.5|cem: pick=policy acc=0.9073 (policy 0.9073)
+  guard burst0.60:3e-3|0|codes|1.0|cem: pick=policy acc=0.9205 (policy 0.9205)
+  guard burst0.60:3e-3|0|codes+il|1.0|cem: pick=policy acc=0.9467 (policy 0.9467)
+  guard burst0.60:3e-3|0|codes|0.5|qmix: pick=policy acc=0.8995 (policy 0.8995)
+  guard burst0.60:3e-3|0|codes|1.0|qmix: pick=policy acc=0.9033 (policy 0.9033)
+  guard burst0.60:3e-3|0|codes+il|1.0|qmix: pick=policy acc=0.9501 (policy 0.9501)
+  guard burst0.60:3e-3|0|codes|0.5|vdn: pick=policy acc=0.9188 (policy 0.9188)
+  guard burst0.60:3e-3|0|codes|1.0|vdn: pick=policy acc=0.9258 (policy 0.9258)
+  guard burst0.60:3e-3|0|codes+il|1.0|vdn: pick=policy acc=0.9466 (policy 0.9466)
+  guard burst0.60:3e-3|1|codes|0.5|greedy: pick=policy acc=0.8824 (policy 0.8824)
+  guard burst0.60:3e-3|1|codes|1.0|greedy: pick=policy acc=0.8824 (policy 0.8824)
+  guard burst0.60:3e-3|1|codes+il|1.0|greedy: pick=secded_il4 acc=0.9403 (policy 0.8732)
+  guard burst0.60:3e-3|1|codes|0.5|ga: pick=policy acc=0.9212 (policy 0.9212)
+  guard burst0.60:3e-3|1|codes|1.0|ga: pick=policy acc=0.9226 (policy 0.9226)
+  guard burst0.60:3e-3|1|codes+il|1.0|ga: pick=policy acc=0.9462 (policy 0.9462)
+  guard burst0.60:3e-3|1|codes|0.5|cem: pick=policy acc=0.9216 (policy 0.9216)
+  guard burst0.60:3e-3|1|codes|1.0|cem: pick=policy acc=0.9203 (policy 0.9203)
+  guard burst0.60:3e-3|1|codes+il|1.0|cem: pick=policy acc=0.9484 (policy 0.9484)
+  guard burst0.60:3e-3|1|codes|0.5|qmix: pick=policy acc=0.9151 (policy 0.9151)
+  guard burst0.60:3e-3|1|codes|1.0|qmix: pick=policy acc=0.9184 (policy 0.9184)
+  guard burst0.60:3e-3|1|codes+il|1.0|qmix: pick=policy acc=0.9401 (policy 0.9401)
+  guard burst0.60:3e-3|1|codes|0.5|vdn: pick=policy acc=0.9173 (policy 0.9173)
+  guard burst0.60:3e-3|1|codes|1.0|vdn: pick=policy acc=0.9243 (policy 0.9243)
+  guard burst0.60:3e-3|1|codes+il|1.0|vdn: pick=policy acc=0.9472 (policy 0.9472)
+  guard burst0.60:3e-3|2|codes|0.5|greedy: pick=policy acc=0.8527 (policy 0.8527)
+  guard burst0.60:3e-3|2|codes|1.0|greedy: pick=policy acc=0.8527 (policy 0.8527)
+  guard burst0.60:3e-3|2|codes+il|1.0|greedy: pick=secded_il4 acc=0.9403 (policy 0.8607)
+  guard burst0.60:3e-3|2|codes|0.5|ga: pick=policy acc=0.9183 (policy 0.9183)
+  guard burst0.60:3e-3|2|codes|1.0|ga: pick=policy acc=0.9196 (policy 0.9196)
+  guard burst0.60:3e-3|2|codes+il|1.0|ga: pick=policy acc=0.9478 (policy 0.9478)
+  guard burst0.60:3e-3|2|codes|0.5|cem: pick=policy acc=0.9206 (policy 0.9206)
+  guard burst0.60:3e-3|2|codes|1.0|cem: pick=policy acc=0.9243 (policy 0.9243)
+  guard burst0.60:3e-3|2|codes+il|1.0|cem: pick=policy acc=0.9479 (policy 0.9479)
+  guard burst0.60:3e-3|2|codes|0.5|qmix: pick=policy acc=0.9006 (policy 0.9006)
+  guard burst0.60:3e-3|2|codes|1.0|qmix: pick=policy acc=0.9250 (policy 0.9250)
+  guard burst0.60:3e-3|2|codes+il|1.0|qmix: pick=policy acc=0.9375 (policy 0.9375)
+  guard burst0.60:3e-3|2|codes|0.5|vdn: pick=policy acc=0.9195 (policy 0.9195)
+  guard burst0.60:3e-3|2|codes|1.0|vdn: pick=policy acc=0.9253 (policy 0.9253)
+  guard burst0.60:3e-3|2|codes+il|1.0|vdn: pick=policy acc=0.9399 (policy 0.9399)
+  guard burst0.60:3e-3|3|codes|0.5|greedy: pick=policy acc=0.8709 (policy 0.8709)
+  guard burst0.60:3e-3|3|codes|1.0|greedy: pick=policy acc=0.8709 (policy 0.8709)
+  guard burst0.60:3e-3|3|codes+il|1.0|greedy: pick=secded_il4 acc=0.9403 (policy 0.8729)
+  guard burst0.60:3e-3|3|codes|0.5|ga: pick=policy acc=0.9170 (policy 0.9170)
+  guard burst0.60:3e-3|3|codes|1.0|ga: pick=policy acc=0.9200 (policy 0.9200)
+  guard burst0.60:3e-3|3|codes+il|1.0|ga: pick=policy acc=0.9458 (policy 0.9458)
+  guard burst0.60:3e-3|3|codes|0.5|cem: pick=policy acc=0.9231 (policy 0.9231)
+  guard burst0.60:3e-3|3|codes|1.0|cem: pick=policy acc=0.9218 (policy 0.9218)
+  guard burst0.60:3e-3|3|codes+il|1.0|cem: pick=policy acc=0.9492 (policy 0.9492)
+  guard burst0.60:3e-3|3|codes|0.5|qmix: pick=policy acc=0.9250 (policy 0.9250)
+  guard burst0.60:3e-3|3|codes|1.0|qmix: pick=policy acc=0.9258 (policy 0.9258)
+  guard burst0.60:3e-3|3|codes+il|1.0|qmix: pick=policy acc=0.9426 (policy 0.9426)
+  guard burst0.60:3e-3|3|codes|0.5|vdn: pick=policy acc=0.9216 (policy 0.9216)
+  guard burst0.60:3e-3|3|codes|1.0|vdn: pick=policy acc=0.9251 (policy 0.9251)
+  guard burst0.60:3e-3|3|codes+il|1.0|vdn: pick=policy acc=0.9457 (policy 0.9457)
+  guard burst0.60:3e-3|4|codes|0.5|greedy: pick=policy acc=0.8599 (policy 0.8599)
+  guard burst0.60:3e-3|4|codes|1.0|greedy: pick=policy acc=0.8599 (policy 0.8599)
+  guard burst0.60:3e-3|4|codes+il|1.0|greedy: pick=secded_il4 acc=0.9403 (policy 0.8608)
+  guard burst0.60:3e-3|4|codes|0.5|ga: pick=policy acc=0.9130 (policy 0.9130)
+  guard burst0.60:3e-3|4|codes|1.0|ga: pick=policy acc=0.9182 (policy 0.9182)
+  guard burst0.60:3e-3|4|codes+il|1.0|ga: pick=policy acc=0.9456 (policy 0.9456)
+  guard burst0.60:3e-3|4|codes|0.5|cem: pick=policy acc=0.9205 (policy 0.9205)
+  guard burst0.60:3e-3|4|codes|1.0|cem: pick=policy acc=0.9200 (policy 0.9200)
+  guard burst0.60:3e-3|4|codes+il|1.0|cem: pick=policy acc=0.9502 (policy 0.9502)
+  guard burst0.60:3e-3|4|codes|0.5|qmix: pick=policy acc=0.9250 (policy 0.9250)
+  guard burst0.60:3e-3|4|codes|1.0|qmix: pick=policy acc=0.9203 (policy 0.9203)
+  guard burst0.60:3e-3|4|codes+il|1.0|qmix: pick=policy acc=0.9429 (policy 0.9429)
+  guard burst0.60:3e-3|4|codes|0.5|vdn: pick=policy acc=0.9250 (policy 0.9250)
+  guard burst0.60:3e-3|4|codes|1.0|vdn: pick=policy acc=0.9175 (policy 0.9175)
+  guard burst0.60:3e-3|4|codes+il|1.0|vdn: pick=policy acc=0.9495 (policy 0.9495)
+  guard iid:3e-3|0|codes|0.5|greedy: pick=policy acc=0.9097 (policy 0.9097)
+  guard iid:3e-3|0|codes|1.0|greedy: pick=secded acc=0.9413 (policy 0.9097)
+  guard iid:3e-3|0|codes+il|1.0|greedy: pick=secded_il4 acc=0.9401 (policy 0.9083)
+  guard iid:3e-3|0|codes|0.5|ga: pick=policy acc=0.9462 (policy 0.9462)
+  guard iid:3e-3|0|codes|1.0|ga: pick=policy acc=0.9475 (policy 0.9475)
+  guard iid:3e-3|0|codes+il|1.0|ga: pick=policy acc=0.9483 (policy 0.9483)
+  guard iid:3e-3|0|codes|0.5|cem: pick=policy acc=0.9488 (policy 0.9488)
+  guard iid:3e-3|0|codes|1.0|cem: pick=policy acc=0.9486 (policy 0.9486)
+  guard iid:3e-3|0|codes+il|1.0|cem: pick=policy acc=0.9492 (policy 0.9492)
+  guard iid:3e-3|0|codes|0.5|qmix: pick=policy acc=0.9365 (policy 0.9365)
+  guard iid:3e-3|0|codes|1.0|qmix: pick=policy acc=0.9395 (policy 0.9395)
+  guard iid:3e-3|0|codes+il|1.0|qmix: pick=policy acc=0.9495 (policy 0.9495)
+  guard iid:3e-3|0|codes|0.5|vdn: pick=policy acc=0.9488 (policy 0.9488)
+  guard iid:3e-3|0|codes|1.0|vdn: pick=policy acc=0.9492 (policy 0.9492)
+  guard iid:3e-3|0|codes+il|1.0|vdn: pick=policy acc=0.9489 (policy 0.9489)
+  guard iid:3e-3|1|codes|0.5|greedy: pick=policy acc=0.8799 (policy 0.8799)
+  guard iid:3e-3|1|codes|1.0|greedy: pick=secded acc=0.9413 (policy 0.8799)
+  guard iid:3e-3|1|codes+il|1.0|greedy: pick=secded_il4 acc=0.9401 (policy 0.8807)
+  guard iid:3e-3|1|codes|0.5|ga: pick=policy acc=0.9447 (policy 0.9447)
+  guard iid:3e-3|1|codes|1.0|ga: pick=policy acc=0.9482 (policy 0.9482)
+  guard iid:3e-3|1|codes+il|1.0|ga: pick=policy acc=0.9484 (policy 0.9484)
+  guard iid:3e-3|1|codes|0.5|cem: pick=policy acc=0.9481 (policy 0.9481)
+  guard iid:3e-3|1|codes|1.0|cem: pick=policy acc=0.9492 (policy 0.9492)
+  guard iid:3e-3|1|codes+il|1.0|cem: pick=policy acc=0.9492 (policy 0.9492)
+  guard iid:3e-3|1|codes|0.5|qmix: pick=policy acc=0.9427 (policy 0.9427)
+  guard iid:3e-3|1|codes|1.0|qmix: pick=policy acc=0.9498 (policy 0.9498)
+  guard iid:3e-3|1|codes+il|1.0|qmix: pick=policy acc=0.9498 (policy 0.9498)
+[2026-12-18 17:07:04] pushed (running)
+  guard iid:3e-3|1|codes|0.5|vdn: pick=policy acc=0.9412 (policy 0.9412)
+  guard iid:3e-3|1|codes|1.0|vdn: pick=policy acc=0.9497 (policy 0.9497)
+  guard iid:3e-3|1|codes+il|1.0|vdn: pick=policy acc=0.9498 (policy 0.9498)
+  guard iid:3e-3|2|codes|0.5|greedy: pick=policy acc=0.9076 (policy 0.9076)
+  guard iid:3e-3|2|codes|1.0|greedy: pick=secded acc=0.9413 (policy 0.9076)
+  guard iid:3e-3|2|codes+il|1.0|greedy: pick=secded_il4 acc=0.9401 (policy 0.9065)
+  guard iid:3e-3|2|codes|0.5|ga: pick=policy acc=0.9481 (policy 0.9481)
+  guard iid:3e-3|2|codes|1.0|ga: pick=policy acc=0.9490 (policy 0.9490)
+  guard iid:3e-3|2|codes+il|1.0|ga: pick=policy acc=0.9493 (policy 0.9493)
+  guard iid:3e-3|2|codes|0.5|cem: pick=policy acc=0.9485 (policy 0.9485)
+  guard iid:3e-3|2|codes|1.0|cem: pick=policy acc=0.9495 (policy 0.9495)
+  guard iid:3e-3|2|codes+il|1.0|cem: pick=policy acc=0.9491 (policy 0.9491)
+  guard iid:3e-3|2|codes|0.5|qmix: pick=policy acc=0.9367 (policy 0.9367)
+  guard iid:3e-3|2|codes|1.0|qmix: pick=policy acc=0.9489 (policy 0.9489)
+  guard iid:3e-3|2|codes+il|1.0|qmix: pick=policy acc=0.9482 (policy 0.9482)
+  guard iid:3e-3|2|codes|0.5|vdn: pick=policy acc=0.9418 (policy 0.9418)
+  guard iid:3e-3|2|codes|1.0|vdn: pick=policy acc=0.9481 (policy 0.9481)
+  guard iid:3e-3|2|codes+il|1.0|vdn: pick=policy acc=0.9455 (policy 0.9455)
+  guard iid:3e-3|3|codes|0.5|greedy: pick=policy acc=0.9083 (policy 0.9083)
+  guard iid:3e-3|3|codes|1.0|greedy: pick=secded acc=0.9413 (policy 0.9083)
+  guard iid:3e-3|3|codes+il|1.0|greedy: pick=secded_il4 acc=0.9401 (policy 0.9001)
+  guard iid:3e-3|3|codes|0.5|ga: pick=policy acc=0.9454 (policy 0.9454)
+  guard iid:3e-3|3|codes|1.0|ga: pick=policy acc=0.9424 (policy 0.9424)
+  guard iid:3e-3|3|codes+il|1.0|ga: pick=policy acc=0.9483 (policy 0.9483)
+  guard iid:3e-3|3|codes|0.5|cem: pick=policy acc=0.9485 (policy 0.9485)
+  guard iid:3e-3|3|codes|1.0|cem: pick=policy acc=0.9475 (policy 0.9475)
+  guard iid:3e-3|3|codes+il|1.0|cem: pick=policy acc=0.9469 (policy 0.9469)
+  guard iid:3e-3|3|codes|0.5|qmix: pick=policy acc=0.9493 (policy 0.9493)
+  guard iid:3e-3|3|codes|1.0|qmix: pick=policy acc=0.9498 (policy 0.9498)
+  guard iid:3e-3|3|codes+il|1.0|qmix: pick=policy acc=0.9425 (policy 0.9425)
+  guard iid:3e-3|3|codes|0.5|vdn: pick=policy acc=0.9493 (policy 0.9493)
+  guard iid:3e-3|3|codes|1.0|vdn: pick=policy acc=0.9498 (policy 0.9498)
+  guard iid:3e-3|3|codes+il|1.0|vdn: pick=policy acc=0.9485 (policy 0.9485)
+  guard iid:3e-3|4|codes|0.5|greedy: pick=policy acc=0.8747 (policy 0.8747)
+  guard iid:3e-3|4|codes|1.0|greedy: pick=secded acc=0.9413 (policy 0.8747)
+  guard iid:3e-3|4|codes+il|1.0|greedy: pick=secded_il4 acc=0.9401 (policy 0.8749)
+  guard iid:3e-3|4|codes|0.5|ga: pick=policy acc=0.9460 (policy 0.9460)
+  guard iid:3e-3|4|codes|1.0|ga: pick=policy acc=0.9458 (policy 0.9458)
+  guard iid:3e-3|4|codes+il|1.0|ga: pick=policy acc=0.9481 (policy 0.9481)
+  guard iid:3e-3|4|codes|0.5|cem: pick=policy acc=0.9477 (policy 0.9477)
+  guard iid:3e-3|4|codes|1.0|cem: pick=policy acc=0.9482 (policy 0.9482)
+  guard iid:3e-3|4|codes+il|1.0|cem: pick=policy acc=0.9500 (policy 0.9500)
+  guard iid:3e-3|4|codes|0.5|qmix: pick=policy acc=0.9493 (policy 0.9493)
+  guard iid:3e-3|4|codes|1.0|qmix: pick=policy acc=0.9498 (policy 0.9498)
+  guard iid:3e-3|4|codes+il|1.0|qmix: pick=policy acc=0.9497 (policy 0.9497)
+  guard iid:3e-3|4|codes|0.5|vdn: pick=policy acc=0.9493 (policy 0.9493)
+  guard iid:3e-3|4|codes|1.0|vdn: pick=policy acc=0.9498 (policy 0.9498)
+  guard iid:3e-3|4|codes+il|1.0|vdn: pick=policy acc=0.9498 (policy 0.9498)
+total 615s
+[2026-12-18 17:08:16] pushed (after guard rc=0)
+P0 = {'search': 0.9500000476837158, 'selection': 0.9497999548912048, 'heldout': 0.9513999819755554}; reference P0 = {'search': 0.9500000476837158, 'selection': 0.9497999548912048, 'heldout': 0.9513999819755554}
+  ratio resnet18 L0 n=1728 k=18: g_zero=7.22e-05 g_flip=1.58e-04 ratio=0.456 nz=0.337
+  ratio resnet18 L1 n=36864 k=369: g_zero=3.79e-06 g_flip=1.03e-05 ratio=0.368 nz=0.273
+  ratio resnet18 L2 n=36864 k=369: g_zero=4.20e-06 g_flip=2.30e-06 ratio=1.824 nz=0.643
+  ratio resnet18 L3 n=36864 k=369: g_zero=5.69e-06 g_flip=1.08e-05 ratio=0.525 nz=0.717
+  ratio resnet18 L4 n=36864 k=369: g_zero=4.47e-06 g_flip=6.78e-07 ratio=6.600 nz=0.645
+  ratio resnet18 L5 n=73728 k=738: g_zero=2.78e-06 g_flip=2.10e-06 ratio=1.323 nz=0.968
+  ratio resnet18 L6 n=147456 k=1475: g_zero=1.49e-06 g_flip=3.05e-07 ratio=4.889 nz=0.952
+  ratio resnet18 L7 n=8192 k=82: g_zero=3.29e-05 g_flip=1.59e-05 ratio=2.077 nz=0.879
+  ratio resnet18 L8 n=147456 k=1475: g_zero=5.42e-07 g_flip=1.02e-06 ratio=0.533 nz=0.957
+  ratio resnet18 L9 n=147456 k=1475: g_zero=6.44e-07 g_flip=2.03e-07 ratio=3.167 nz=0.900
+  ratio resnet18 L10 n=294912 k=2950: g_zero=5.08e-07 g_flip=-5.08e-08 ratio=nan nz=0.965
+  ratio resnet18 L11 n=589824 k=5899: g_zero=1.27e-07 g_flip=8.48e-08 ratio=1.500 nz=0.967
+  ratio resnet18 L12 n=32768 k=328: g_zero=4.27e-06 g_flip=4.57e-07 ratio=9.333 nz=0.907
+  ratio resnet18 L13 n=589824 k=5899: g_zero=1.36e-07 g_flip=1.95e-07 ratio=0.696 nz=0.951
+  ratio resnet18 L14 n=589824 k=5899: g_zero=4.24e-08 g_flip=2.63e-07 ratio=0.161 nz=0.942
+  ratio resnet18 L15 n=1179648 k=11797: g_zero=3.39e-08 g_flip=-3.39e-08 ratio=nan nz=0.941
+  ratio resnet18 L16 n=2359296 k=23593: g_zero=3.18e-08 g_flip=5.93e-08 ratio=0.536 nz=0.929
+  ratio resnet18 L17 n=131072 k=1311: g_zero=8.77e-07 g_flip=9.92e-07 ratio=0.885 nz=0.945
+  ratio resnet18 L18 n=2359296 k=23593: g_zero=3.60e-08 g_flip=4.87e-08 ratio=0.739 nz=0.897
+  ratio resnet18 L19 n=2359296 k=23593: g_zero=2.12e-09 g_flip=4.24e-08 ratio=0.050 nz=0.824
+  ratio resnet18 L20 n=5120 k=52: g_zero=1.44e-05 g_flip=2.12e-05 ratio=0.682 nz=0.996
+total 55s
+[2026-12-18 17:09:14] pushed (after ratio rc=0)
+P0 = {'search': 0.9500000476837158, 'selection': 0.9497999548912048, 'heldout': 0.9513999819755554}; reference P0 = {'search': 0.9500000476837158, 'selection': 0.9497999548912048, 'heldout': 0.9513999819755554}
+  addheld burst0.30:3e-3 codes+il: 60 allocations
+  addheld burst0.30:3e-3 codes: 60 allocations
+  addheld burst0.60:3e-3 codes+il: 60 allocations
+[2026-12-18 17:22:05] pushed (running)
+  addheld burst0.60:3e-3 codes: 60 allocations
+  addheld iid:3e-3 codes+il: 60 allocations
+  addheld iid:3e-3 codes: 60 allocations
+total 1160s
+[2026-12-18 17:28:38] pushed (after addheld rc=0)
+P0 = {'search': 0.9500000476837158, 'selection': 0.9497999548912048, 'heldout': 0.9513999819755554}; reference P0 = {'search': 0.9500000476837158, 'selection': 0.9497999548912048, 'heldout': 0.9513999819755554}
+[study resnet18 iid_keep:3e-3 seed=0] start
+  uniform[none] -        f=None  bits=0.000 acc=76.54 q=0
+  uniform[parity] -        f=None  bits=0.125 acc=76.54 q=0
+  uniform[secded] -        f=None  bits=1.000 acc=93.84 q=0
+  uniform[secded_il4] -        f=None  bits=1.000 acc=94.26 q=0
+  uniform[dected] -        f=None  bits=1.875 acc=95.01 q=0
+  uniform[dected_il4] -        f=None  bits=1.875 acc=95.00 q=0
+  value table codes+il: 254 probes, 260s
+  mckp         codes+il f=0.25  bits=0.237 acc=94.68 q=254
+  mckp         codes+il f=0.5   bits=0.488 acc=94.81 q=254
+  mckp         codes+il f=1.0   bits=0.792 acc=94.83 q=254
+  mckp_refine  codes+il f=1.0   bits=0.792 acc=94.83 q=354
+  mckp_refine_guard codes+il f=1.0   bits=0.792 acc=94.83 q=354
+  mckp         codes+il f=1.5   bits=0.792 acc=94.83 q=254
+  mckp         codes+il f=2.0   bits=0.792 acc=94.83 q=254
+  value table codes: 128 probes, 437s
+  mckp         codes    f=0.25  bits=0.237 acc=94.71 q=128
+  rank         codes    f=0.25  bits=0.249 acc=93.70 q=128
+  mckp         codes    f=0.5   bits=0.481 acc=94.85 q=128
+  rank         codes    f=0.5   bits=0.354 acc=93.78 q=128
+  mckp         codes    f=1.0   bits=0.580 acc=94.89 q=128
+[2026-12-18 17:37:07] pushed (running)
+  mckp_refine  codes    f=1.0   bits=0.794 acc=94.93 q=228
+  mckp_refine_guard codes    f=1.0   bits=0.794 acc=94.93 q=228
+  rank         codes    f=1.0   bits=0.354 acc=93.78 q=128
+  mckp         codes    f=1.5   bits=0.580 acc=94.89 q=128
+  rank         codes    f=1.5   bits=0.354 acc=93.78 q=128
+  mckp         codes    f=2.0   bits=0.580 acc=94.89 q=128
+  rank         codes    f=2.0   bits=0.354 acc=93.78 q=128
+[study resnet18 iid_keep:3e-3 seed=0] done in 566s
+[study resnet18 iid_keep:3e-3 seed=1] start
+  uniform[none] -        f=None  bits=0.000 acc=76.54 q=0
+  uniform[parity] -        f=None  bits=0.125 acc=76.54 q=0
+  uniform[secded] -        f=None  bits=1.000 acc=93.84 q=0
+  uniform[secded_il4] -        f=None  bits=1.000 acc=94.26 q=0
+  uniform[dected] -        f=None  bits=1.875 acc=95.01 q=0
+  uniform[dected_il4] -        f=None  bits=1.875 acc=95.00 q=0
+  value table codes+il: 254 probes, 218s
+  mckp         codes+il f=0.25  bits=0.249 acc=94.42 q=254
+  mckp         codes+il f=0.5   bits=0.499 acc=94.89 q=254
+  mckp         codes+il f=1.0   bits=0.922 acc=94.91 q=254
+  mckp_refine  codes+il f=1.0   bits=0.942 acc=94.92 q=354
+  mckp_refine_guard codes+il f=1.0   bits=0.942 acc=94.92 q=354
+  mckp         codes+il f=1.5   bits=1.292 acc=94.90 q=254
+  mckp         codes+il f=2.0   bits=1.292 acc=94.90 q=254
+  value table codes: 128 probes, 397s
+  mckp         codes    f=0.25  bits=0.249 acc=94.35 q=128
+  rank         codes    f=0.25  bits=0.242 acc=93.51 q=128
+  mckp         codes    f=0.5   bits=0.489 acc=94.86 q=128
+  rank         codes    f=0.5   bits=0.347 acc=93.64 q=128
+  mckp         codes    f=1.0   bits=0.912 acc=94.84 q=128
+  mckp_refine  codes    f=1.0   bits=0.922 acc=94.97 q=228
+  mckp_refine_guard codes    f=1.0   bits=0.922 acc=94.97 q=228
+  rank         codes    f=1.0   bits=0.770 acc=93.63 q=128
+  mckp         codes    f=1.5   bits=1.282 acc=94.85 q=128
+  rank         codes    f=1.5   bits=0.770 acc=93.63 q=128
+  mckp         codes    f=2.0   bits=1.282 acc=94.85 q=128
+  rank         codes    f=2.0   bits=0.770 acc=93.63 q=128
+[study resnet18 iid_keep:3e-3 seed=1] done in 539s
+[study resnet18 iid_keep:3e-3 seed=2] start
+  uniform[none] -        f=None  bits=0.000 acc=76.54 q=0
+  uniform[parity] -        f=None  bits=0.125 acc=76.54 q=0
+  uniform[secded] -        f=None  bits=1.000 acc=93.84 q=0
+  uniform[secded_il4] -        f=None  bits=1.000 acc=94.26 q=0
+  uniform[dected] -        f=None  bits=1.875 acc=95.01 q=0
+  uniform[dected_il4] -        f=None  bits=1.875 acc=95.00 q=0
+  value table codes+il: 254 probes, 218s
+  mckp         codes+il f=0.25  bits=0.248 acc=94.66 q=254
+  mckp         codes+il f=0.5   bits=0.439 acc=94.80 q=254
+  mckp         codes+il f=1.0   bits=0.997 acc=94.80 q=254
+[2026-12-18 17:52:08] pushed (running)
+  mckp_refine  codes+il f=1.0   bits=0.997 acc=94.80 q=354
+  mckp_refine_guard codes+il f=1.0   bits=0.997 acc=94.80 q=354
+  mckp         codes+il f=1.5   bits=1.324 acc=94.83 q=254
+  mckp         codes+il f=2.0   bits=1.324 acc=94.83 q=254
+  value table codes: 128 probes, 392s
+  mckp         codes    f=0.25  bits=0.238 acc=94.75 q=128
+  rank         codes    f=0.25  bits=0.247 acc=93.59 q=128
+  mckp         codes    f=0.5   bits=0.489 acc=94.81 q=128
+  rank         codes    f=0.5   bits=0.366 acc=93.80 q=128
+  mckp         codes    f=1.0   bits=0.957 acc=94.92 q=128
+  mckp_refine  codes    f=1.0   bits=0.964 acc=94.92 q=220
+  mckp_refine_guard codes    f=1.0   bits=0.964 acc=94.92 q=220
+  rank         codes    f=1.0   bits=0.789 acc=93.82 q=128
+  mckp         codes    f=1.5   bits=1.327 acc=94.93 q=128
+  rank         codes    f=1.5   bits=0.789 acc=93.82 q=128
+  mckp         codes    f=2.0   bits=1.327 acc=94.93 q=128
+  rank         codes    f=2.0   bits=0.789 acc=93.82 q=128
+[study resnet18 iid_keep:3e-3 seed=2] done in 527s
+[study resnet18 burst0.30_keep:3e-3 seed=0] start
+  uniform[none] -        f=None  bits=0.000 acc=83.61 q=0
+  uniform[parity] -        f=None  bits=0.125 acc=83.61 q=0
+  uniform[secded] -        f=None  bits=1.000 acc=91.10 q=0
+  uniform[secded_il4] -        f=None  bits=1.000 acc=94.12 q=0
+  uniform[dected] -        f=None  bits=1.875 acc=93.78 q=0
+  uniform[dected_il4] -        f=None  bits=1.875 acc=95.02 q=0
+  value table codes+il: 254 probes, 271s
+  mckp         codes+il f=0.25  bits=0.219 acc=94.26 q=254
+  mckp         codes+il f=0.5   bits=0.476 acc=94.51 q=254
+  mckp         codes+il f=1.0   bits=0.945 acc=94.53 q=254
+  mckp_refine  codes+il f=1.0   bits=0.930 acc=94.57 q=354
+  mckp_refine_guard codes+il f=1.0   bits=0.930 acc=94.57 q=354
+  mckp         codes+il f=1.5   bits=1.038 acc=94.55 q=254
+  mckp         codes+il f=2.0   bits=1.038 acc=94.55 q=254
+  value table codes: 128 probes, 471s
+  mckp         codes    f=0.25  bits=0.245 acc=92.85 q=128
+  rank         codes    f=0.25  bits=0.232 acc=90.56 q=128
+  mckp         codes    f=0.5   bits=0.449 acc=93.12 q=128
+  rank         codes    f=0.5   bits=0.338 acc=90.68 q=128
+  mckp         codes    f=1.0   bits=0.945 acc=93.19 q=128
+  mckp_refine  codes    f=1.0   bits=0.966 acc=93.72 q=228
+  mckp_refine_guard codes    f=1.0   bits=0.966 acc=93.72 q=228
+  rank         codes    f=1.0   bits=0.760 acc=90.68 q=128
+  mckp         codes    f=1.5   bits=1.367 acc=93.19 q=128
+  rank         codes    f=1.5   bits=0.760 acc=90.68 q=128
+  mckp         codes    f=2.0   bits=1.367 acc=93.19 q=128
+  rank         codes    f=2.0   bits=0.760 acc=90.68 q=128
+[study resnet18 burst0.30_keep:3e-3 seed=0] done in 621s
+[study resnet18 burst0.30_keep:3e-3 seed=1] start
+  uniform[none] -        f=None  bits=0.000 acc=83.61 q=0
+  uniform[parity] -        f=None  bits=0.125 acc=83.61 q=0
+  uniform[secded] -        f=None  bits=1.000 acc=91.10 q=0
+  uniform[secded_il4] -        f=None  bits=1.000 acc=94.12 q=0
+  uniform[dected] -        f=None  bits=1.875 acc=93.78 q=0
+  uniform[dected_il4] -        f=None  bits=1.875 acc=95.02 q=0
+[2026-12-18 18:07:10] pushed (running)
+  value table codes+il: 254 probes, 231s
+  mckp         codes+il f=0.25  bits=0.242 acc=94.45 q=254
+  mckp         codes+il f=0.5   bits=0.484 acc=94.63 q=254
+  mckp         codes+il f=1.0   bits=0.973 acc=94.67 q=254
+  mckp_refine  codes+il f=1.0   bits=0.995 acc=94.70 q=354
+  mckp_refine_guard codes+il f=1.0   bits=0.995 acc=94.70 q=354
+  mckp         codes+il f=1.5   bits=1.415 acc=94.71 q=254
+  mckp         codes+il f=2.0   bits=1.627 acc=94.71 q=254
+  value table codes: 128 probes, 427s
+  mckp         codes    f=0.25  bits=0.249 acc=93.42 q=128
+  rank         codes    f=0.25  bits=0.242 acc=90.83 q=128
+  mckp         codes    f=0.5   bits=0.488 acc=93.46 q=128
+  rank         codes    f=0.5   bits=0.348 acc=90.93 q=128
+  mckp         codes    f=1.0   bits=0.851 acc=93.60 q=128
+  mckp_refine  codes    f=1.0   bits=0.686 acc=93.74 q=228
+  mckp_refine_guard codes    f=1.0   bits=0.686 acc=93.74 q=228
+  rank         codes    f=1.0   bits=0.559 acc=90.92 q=128
+  mckp         codes    f=1.5   bits=1.432 acc=93.62 q=128
+  rank         codes    f=1.5   bits=0.559 acc=90.92 q=128
+  mckp         codes    f=2.0   bits=1.432 acc=93.62 q=128
+  rank         codes    f=2.0   bits=0.559 acc=90.92 q=128
+[study resnet18 burst0.30_keep:3e-3 seed=1] done in 577s
+[study resnet18 burst0.30_keep:3e-3 seed=2] start
+  uniform[none] -        f=None  bits=0.000 acc=83.61 q=0
+  uniform[parity] -        f=None  bits=0.125 acc=83.61 q=0
+  uniform[secded] -        f=None  bits=1.000 acc=91.10 q=0
+  uniform[secded_il4] -        f=None  bits=1.000 acc=94.12 q=0
+  uniform[dected] -        f=None  bits=1.875 acc=93.78 q=0
+  uniform[dected_il4] -        f=None  bits=1.875 acc=95.02 q=0
+  value table codes+il: 254 probes, 231s
+  mckp         codes+il f=0.25  bits=0.250 acc=94.11 q=254
+  mckp         codes+il f=0.5   bits=0.492 acc=94.28 q=254
+  mckp         codes+il f=1.0   bits=0.981 acc=94.27 q=254
+  mckp_refine  codes+il f=1.0   bits=0.835 acc=94.50 q=354
+  mckp_refine_guard codes+il f=1.0   bits=0.835 acc=94.50 q=354
+  mckp         codes+il f=1.5   bits=1.192 acc=94.27 q=254
+  mckp         codes+il f=2.0   bits=1.192 acc=94.27 q=254
+[2026-12-18 18:22:12] pushed (running)
+  value table codes: 128 probes, 422s
+  mckp         codes    f=0.25  bits=0.238 acc=93.28 q=128
+  rank         codes    f=0.25  bits=0.226 acc=90.78 q=128
+  mckp         codes    f=0.5   bits=0.359 acc=93.44 q=128
+  rank         codes    f=0.5   bits=0.437 acc=90.78 q=128
+  mckp         codes    f=1.0   bits=0.953 acc=93.53 q=128
+  mckp_refine  codes    f=1.0   bits=0.876 acc=93.78 q=228
+  mckp_refine_guard codes    f=1.0   bits=0.876 acc=93.78 q=228
+  rank         codes    f=1.0   bits=0.649 acc=90.75 q=128
+  mckp         codes    f=1.5   bits=1.164 acc=93.55 q=128
+  rank         codes    f=1.5   bits=0.649 acc=90.75 q=128
+  mckp         codes    f=2.0   bits=1.164 acc=93.55 q=128
+  rank         codes    f=2.0   bits=0.649 acc=90.75 q=128
+[study resnet18 burst0.30_keep:3e-3 seed=2] done in 571s
+[study resnet18 burst0.60_keep:3e-3 seed=0] start
+  uniform[none] -        f=None  bits=0.000 acc=84.12 q=0
+  uniform[parity] -        f=None  bits=0.125 acc=84.12 q=0
+  uniform[secded] -        f=None  bits=1.000 acc=88.05 q=0
+  uniform[secded_il4] -        f=None  bits=1.000 acc=94.07 q=0
+  uniform[dected] -        f=None  bits=1.875 acc=92.78 q=0
+  uniform[dected_il4] -        f=None  bits=1.875 acc=94.99 q=0
+  value table codes+il: 254 probes, 270s
+  mckp         codes+il f=0.25  bits=0.243 acc=94.71 q=254
+  mckp         codes+il f=0.5   bits=0.448 acc=94.73 q=254
+  mckp         codes+il f=1.0   bits=0.963 acc=94.74 q=254
+  mckp_refine  codes+il f=1.0   bits=0.963 acc=94.86 q=354
+  mckp_refine_guard codes+il f=1.0   bits=0.963 acc=94.86 q=354
+  mckp         codes+il f=1.5   bits=1.359 acc=94.76 q=254
+  mckp         codes+il f=2.0   bits=1.359 acc=94.76 q=254
+  value table codes: 128 probes, 469s
+  mckp         codes    f=0.25  bits=0.246 acc=92.06 q=128
+  rank         codes    f=0.25  bits=0.215 acc=87.19 q=128
+  mckp         codes    f=0.5   bits=0.452 acc=92.53 q=128
+  rank         codes    f=0.5   bits=0.321 acc=87.25 q=128
+  mckp         codes    f=1.0   bits=0.861 acc=92.60 q=128
+  mckp_refine  codes    f=1.0   bits=0.861 acc=92.60 q=228
+  mckp_refine_guard codes    f=1.0   bits=0.861 acc=92.60 q=228
+  rank         codes    f=1.0   bits=0.532 acc=87.23 q=128
+  mckp         codes    f=1.5   bits=0.861 acc=92.60 q=128
+  rank         codes    f=1.5   bits=0.532 acc=87.23 q=128
+  mckp         codes    f=2.0   bits=0.861 acc=92.60 q=128
+  rank         codes    f=2.0   bits=0.532 acc=87.23 q=128
+[study resnet18 burst0.60_keep:3e-3 seed=0] done in 605s
+[study resnet18 burst0.60_keep:3e-3 seed=1] start
+  uniform[none] -        f=None  bits=0.000 acc=84.12 q=0
+  uniform[parity] -        f=None  bits=0.125 acc=84.12 q=0
+  uniform[secded] -        f=None  bits=1.000 acc=88.05 q=0
+  uniform[secded_il4] -        f=None  bits=1.000 acc=94.07 q=0
+  uniform[dected] -        f=None  bits=1.875 acc=92.78 q=0
+  uniform[dected_il4] -        f=None  bits=1.875 acc=94.99 q=0
+[2026-12-18 18:37:13] pushed (running)
+  value table codes+il: 254 probes, 231s
+  mckp         codes+il f=0.25  bits=0.241 acc=94.73 q=254
+  mckp         codes+il f=0.5   bits=0.498 acc=94.91 q=254
+  mckp         codes+il f=1.0   bits=0.921 acc=94.93 q=254
+  mckp_refine  codes+il f=1.0   bits=0.931 acc=94.93 q=354
+  mckp_refine_guard codes+il f=1.0   bits=0.931 acc=94.93 q=354
+  mckp         codes+il f=1.5   bits=1.132 acc=94.91 q=254
+  mckp         codes+il f=2.0   bits=1.132 acc=94.91 q=254
+  value table codes: 128 probes, 420s
+  mckp         codes    f=0.25  bits=0.232 acc=91.84 q=128
+  rank         codes    f=0.25  bits=0.133 acc=86.90 q=128
+  mckp         codes    f=0.5   bits=0.427 acc=92.14 q=128
+  rank         codes    f=0.5   bits=0.345 acc=86.91 q=128
+  mckp         codes    f=1.0   bits=0.823 acc=92.17 q=128
+  mckp_refine  codes    f=1.0   bits=0.929 acc=92.55 q=228
+  mckp_refine_guard codes    f=1.0   bits=0.929 acc=92.55 q=228
+  rank         codes    f=1.0   bits=0.767 acc=86.93 q=128
+  mckp         codes    f=1.5   bits=1.431 acc=92.16 q=128
+  rank         codes    f=1.5   bits=0.767 acc=86.93 q=128
+  mckp         codes    f=2.0   bits=1.431 acc=92.16 q=128
+  rank         codes    f=2.0   bits=0.767 acc=86.93 q=128
+[study resnet18 burst0.60_keep:3e-3 seed=1] done in 569s
+[study resnet18 burst0.60_keep:3e-3 seed=2] start
+  uniform[none] -        f=None  bits=0.000 acc=84.12 q=0
+  uniform[parity] -        f=None  bits=0.125 acc=84.12 q=0
+  uniform[secded] -        f=None  bits=1.000 acc=88.05 q=0
+  uniform[secded_il4] -        f=None  bits=1.000 acc=94.07 q=0
+  uniform[dected] -        f=None  bits=1.875 acc=92.78 q=0
+  uniform[dected_il4] -        f=None  bits=1.875 acc=94.99 q=0
+  value table codes+il: 254 probes, 230s
+  mckp         codes+il f=0.25  bits=0.248 acc=94.42 q=254
+  mckp         codes+il f=0.5   bits=0.400 acc=94.49 q=254
+  mckp         codes+il f=1.0   bits=0.823 acc=94.50 q=254
+  mckp_refine  codes+il f=1.0   bits=0.961 acc=94.84 q=354
+  mckp_refine_guard codes+il f=1.0   bits=0.961 acc=94.84 q=354
+  mckp         codes+il f=1.5   bits=1.404 acc=94.53 q=254
+  mckp         codes+il f=2.0   bits=1.404 acc=94.53 q=254
+  value table codes: 128 probes, 419s
+  mckp         codes    f=0.25  bits=0.201 acc=92.28 q=128
+  rank         codes    f=0.25  bits=0.053 acc=87.43 q=128
+[2026-12-18 18:52:15] pushed (running)
+  mckp         codes    f=0.5   bits=0.498 acc=92.58 q=128
+  rank         codes    f=0.5   bits=0.264 acc=87.44 q=128
+  mckp         codes    f=1.0   bits=0.895 acc=92.60 q=128
+  mckp_refine  codes    f=1.0   bits=0.995 acc=92.61 q=228
+  mckp_refine_guard codes    f=1.0   bits=0.995 acc=92.61 q=228
+  rank         codes    f=1.0   bits=0.264 acc=87.44 q=128
+  mckp         codes    f=1.5   bits=1.106 acc=92.60 q=128
+  rank         codes    f=1.5   bits=0.264 acc=87.44 q=128
+  mckp         codes    f=2.0   bits=1.106 acc=92.60 q=128
+  rank         codes    f=2.0   bits=0.264 acc=87.44 q=128
+[study resnet18 burst0.60_keep:3e-3 seed=2] done in 561s
+[study resnet18 iid_hsiao_keep:3e-3 seed=0] start
+  uniform[none] -        f=None  bits=0.000 acc=76.54 q=0
+  uniform[parity] -        f=None  bits=0.125 acc=76.54 q=0
+  uniform[secded] -        f=None  bits=1.000 acc=93.82 q=0
+  uniform[secded_il4] -        f=None  bits=1.000 acc=94.34 q=0
+  uniform[dected] -        f=None  bits=1.875 acc=95.01 q=0
+  uniform[dected_il4] -        f=None  bits=1.875 acc=95.00 q=0
+  value table codes+il: 254 probes, 260s
+  mckp         codes+il f=0.25  bits=0.226 acc=94.66 q=254
+  mckp         codes+il f=0.5   bits=0.476 acc=94.82 q=254
+  mckp         codes+il f=1.0   bits=0.569 acc=94.84 q=254
+  mckp_refine  codes+il f=1.0   bits=0.569 acc=94.84 q=354
+  mckp_refine_guard codes+il f=1.0   bits=0.569 acc=94.84 q=354
+  mckp         codes+il f=1.5   bits=0.569 acc=94.84 q=254
+  mckp         codes+il f=2.0   bits=0.569 acc=94.84 q=254
+  value table codes: 128 probes, 449s
+  mckp         codes    f=0.25  bits=0.237 acc=94.71 q=128
+  rank         codes    f=0.25  bits=0.196 acc=93.59 q=128
+  mckp         codes    f=0.5   bits=0.481 acc=94.83 q=128
+  rank         codes    f=0.5   bits=0.301 acc=93.71 q=128
+  mckp         codes    f=1.0   bits=0.580 acc=94.88 q=128
+  mckp_refine  codes    f=1.0   bits=0.800 acc=94.89 q=228
+  mckp_refine_guard codes    f=1.0   bits=0.800 acc=94.89 q=228
+  rank         codes    f=1.0   bits=0.301 acc=93.71 q=128
+  mckp         codes    f=1.5   bits=0.580 acc=94.88 q=128
+  rank         codes    f=1.5   bits=0.301 acc=93.71 q=128
+  mckp         codes    f=2.0   bits=0.580 acc=94.88 q=128
+  rank         codes    f=2.0   bits=0.301 acc=93.71 q=128
+[study resnet18 iid_hsiao_keep:3e-3 seed=0] done in 587s
+[study resnet18 iid_hsiao_keep:3e-3 seed=1] start
+  uniform[none] -        f=None  bits=0.000 acc=76.54 q=0
+  uniform[parity] -        f=None  bits=0.125 acc=76.54 q=0
+  uniform[secded] -        f=None  bits=1.000 acc=93.82 q=0
+  uniform[secded_il4] -        f=None  bits=1.000 acc=94.34 q=0
+  uniform[dected] -        f=None  bits=1.875 acc=95.01 q=0
+  uniform[dected_il4] -        f=None  bits=1.875 acc=95.00 q=0
+[2026-12-18 19:07:16] pushed (running)
+  value table codes+il: 254 probes, 220s
+  mckp         codes+il f=0.25  bits=0.250 acc=94.56 q=254
+  mckp         codes+il f=0.5   bits=0.474 acc=94.87 q=254
+  mckp         codes+il f=1.0   bits=0.942 acc=94.91 q=254
+  mckp_refine  codes+il f=1.0   bits=0.942 acc=94.91 q=354
+  mckp_refine_guard codes+il f=1.0   bits=0.942 acc=94.91 q=354
+  mckp         codes+il f=1.5   bits=1.312 acc=94.90 q=254
+  mckp         codes+il f=2.0   bits=1.312 acc=94.90 q=254
+  value table codes: 128 probes, 406s
+  mckp         codes    f=0.25  bits=0.249 acc=94.40 q=128
+  rank         codes    f=0.25  bits=0.242 acc=93.54 q=128
+  mckp         codes    f=0.5   bits=0.486 acc=94.64 q=128
+  rank         codes    f=0.5   bits=0.347 acc=93.61 q=128
+  mckp         codes    f=1.0   bits=0.909 acc=94.66 q=128
+  mckp_refine  codes    f=1.0   bits=0.921 acc=94.97 q=228
+  mckp_refine_guard codes    f=1.0   bits=0.921 acc=94.97 q=228
+  rank         codes    f=1.0   bits=0.770 acc=93.62 q=128
+  mckp         codes    f=1.5   bits=1.279 acc=94.64 q=128
+  rank         codes    f=1.5   bits=0.770 acc=93.62 q=128
+  mckp         codes    f=2.0   bits=1.279 acc=94.64 q=128
+  rank         codes    f=2.0   bits=0.770 acc=93.62 q=128
+[study resnet18 iid_hsiao_keep:3e-3 seed=1] done in 557s
+[study resnet18 iid_hsiao_keep:3e-3 seed=2] start
+  uniform[none] -        f=None  bits=0.000 acc=76.54 q=0
+  uniform[parity] -        f=None  bits=0.125 acc=76.54 q=0
+  uniform[secded] -        f=None  bits=1.000 acc=93.82 q=0
+  uniform[secded_il4] -        f=None  bits=1.000 acc=94.34 q=0
+  uniform[dected] -        f=None  bits=1.875 acc=95.01 q=0
+  uniform[dected_il4] -        f=None  bits=1.875 acc=95.00 q=0
+  value table codes+il: 254 probes, 219s
+  mckp         codes+il f=0.25  bits=0.248 acc=94.64 q=254
+  mckp         codes+il f=0.5   bits=0.461 acc=94.81 q=254
+  mckp         codes+il f=1.0   bits=0.998 acc=94.83 q=254
+  mckp_refine  codes+il f=1.0   bits=0.998 acc=94.83 q=354
+  mckp_refine_guard codes+il f=1.0   bits=0.998 acc=94.83 q=354
+  mckp         codes+il f=1.5   bits=1.253 acc=94.87 q=254
+  mckp         codes+il f=2.0   bits=1.253 acc=94.87 q=254
+  value table codes: 128 probes, 409s
+  mckp         codes    f=0.25  bits=0.238 acc=94.73 q=128
+  rank         codes    f=0.25  bits=0.247 acc=93.61 q=128
+  mckp         codes    f=0.5   bits=0.489 acc=94.81 q=128
+  rank         codes    f=0.5   bits=0.366 acc=93.80 q=128
+  mckp         codes    f=1.0   bits=0.957 acc=94.91 q=128
+[2026-12-18 19:22:18] pushed (running)
+  mckp_refine  codes    f=1.0   bits=0.957 acc=94.91 q=228
+  mckp_refine_guard codes    f=1.0   bits=0.957 acc=94.91 q=228
+  rank         codes    f=1.0   bits=0.789 acc=93.82 q=128
+  mckp         codes    f=1.5   bits=1.189 acc=94.92 q=128
+  rank         codes    f=1.5   bits=0.789 acc=93.82 q=128
+  mckp         codes    f=2.0   bits=1.189 acc=94.92 q=128
+  rank         codes    f=2.0   bits=0.789 acc=93.82 q=128
+[study resnet18 iid_hsiao_keep:3e-3 seed=2] done in 558s
+[study resnet18 burst0.30_hsiao_keep:3e-3 seed=0] start
+  uniform[none] -        f=None  bits=0.000 acc=83.61 q=0
+  uniform[parity] -        f=None  bits=0.125 acc=83.61 q=0
+  uniform[secded] -        f=None  bits=1.000 acc=91.74 q=0
+  uniform[secded_il4] -        f=None  bits=1.000 acc=94.17 q=0
+  uniform[dected] -        f=None  bits=1.875 acc=93.78 q=0
+  uniform[dected_il4] -        f=None  bits=1.875 acc=95.02 q=0
+  value table codes+il: 254 probes, 273s
+  mckp         codes+il f=0.25  bits=0.247 acc=94.27 q=254
+  mckp         codes+il f=0.5   bits=0.500 acc=94.53 q=254
+  mckp         codes+il f=1.0   bits=0.650 acc=94.55 q=254
+  mckp_refine  codes+il f=1.0   bits=0.861 acc=94.61 q=354
+  mckp_refine_guard codes+il f=1.0   bits=0.861 acc=94.61 q=354
+  mckp         codes+il f=1.5   bits=0.650 acc=94.55 q=254
+  mckp         codes+il f=2.0   bits=0.650 acc=94.55 q=254
+  value table codes: 128 probes, 472s
+  mckp         codes    f=0.25  bits=0.243 acc=92.87 q=128
+  rank         codes    f=0.25  bits=0.248 acc=91.33 q=128
+  mckp         codes    f=0.5   bits=0.466 acc=93.13 q=128
+  rank         codes    f=0.5   bits=0.459 acc=91.32 q=128
+  mckp         codes    f=1.0   bits=0.875 acc=93.28 q=128
+  mckp_refine  codes    f=1.0   bits=0.898 acc=93.77 q=228
+  mckp_refine_guard codes    f=1.0   bits=0.898 acc=93.77 q=228
+  rank         codes    f=1.0   bits=0.565 acc=91.41 q=128
+  mckp         codes    f=1.5   bits=1.272 acc=93.28 q=128
+  rank         codes    f=1.5   bits=0.565 acc=91.41 q=128
+  mckp         codes    f=2.0   bits=1.272 acc=93.28 q=128
+  rank         codes    f=2.0   bits=0.565 acc=91.41 q=128
+[study resnet18 burst0.30_hsiao_keep:3e-3 seed=0] done in 624s
+[study resnet18 burst0.30_hsiao_keep:3e-3 seed=1] start
+  uniform[none] -        f=None  bits=0.000 acc=83.61 q=0
+  uniform[parity] -        f=None  bits=0.125 acc=83.61 q=0
+  uniform[secded] -        f=None  bits=1.000 acc=91.74 q=0
+  uniform[secded_il4] -        f=None  bits=1.000 acc=94.17 q=0
+  uniform[dected] -        f=None  bits=1.875 acc=93.78 q=0
+  uniform[dected_il4] -        f=None  bits=1.875 acc=95.02 q=0
+  value table codes+il: 254 probes, 233s
+  mckp         codes+il f=0.25  bits=0.250 acc=94.56 q=254
+  mckp         codes+il f=0.5   bits=0.478 acc=94.62 q=254
+[2026-12-18 19:37:20] pushed (running)
+  mckp         codes+il f=1.0   bits=0.966 acc=94.67 q=254
+  mckp_refine  codes+il f=1.0   bits=0.966 acc=94.67 q=354
+  mckp_refine_guard codes+il f=1.0   bits=0.966 acc=94.67 q=354
+  mckp         codes+il f=1.5   bits=1.363 acc=94.65 q=254
+  mckp         codes+il f=2.0   bits=1.574 acc=94.65 q=254
+  value table codes: 128 probes, 432s
+  mckp         codes    f=0.25  bits=0.248 acc=93.28 q=128
+  rank         codes    f=0.25  bits=0.249 acc=91.62 q=128
+  mckp         codes    f=0.5   bits=0.499 acc=93.40 q=128
+  rank         codes    f=0.5   bits=0.354 acc=91.73 q=128
+  mckp         codes    f=1.0   bits=0.883 acc=93.68 q=128
+  mckp_refine  codes    f=1.0   bits=0.839 acc=93.69 q=228
+  mckp_refine_guard codes    f=1.0   bits=0.839 acc=93.69 q=228
+  rank         codes    f=1.0   bits=0.777 acc=91.71 q=128
+  mckp         codes    f=1.5   bits=1.464 acc=93.73 q=128
+  rank         codes    f=1.5   bits=0.777 acc=91.71 q=128
+  mckp         codes    f=2.0   bits=1.676 acc=93.73 q=128
+  rank         codes    f=2.0   bits=0.777 acc=91.71 q=128
+[study resnet18 burst0.30_hsiao_keep:3e-3 seed=1] done in 596s
+[study resnet18 burst0.30_hsiao_keep:3e-3 seed=2] start
+  uniform[none] -        f=None  bits=0.000 acc=83.61 q=0
+  uniform[parity] -        f=None  bits=0.125 acc=83.61 q=0
+  uniform[secded] -        f=None  bits=1.000 acc=91.74 q=0
+  uniform[secded_il4] -        f=None  bits=1.000 acc=94.17 q=0
+  uniform[dected] -        f=None  bits=1.875 acc=93.78 q=0
+  uniform[dected_il4] -        f=None  bits=1.875 acc=95.02 q=0
+  value table codes+il: 254 probes, 233s
+  mckp         codes+il f=0.25  bits=0.250 acc=94.16 q=254
+  mckp         codes+il f=0.5   bits=0.492 acc=94.35 q=254
+  mckp         codes+il f=1.0   bits=0.981 acc=94.39 q=254
+  mckp_refine  codes+il f=1.0   bits=0.874 acc=94.40 q=354
+  mckp_refine_guard codes+il f=1.0   bits=0.874 acc=94.40 q=354
+  mckp         codes+il f=1.5   bits=1.238 acc=94.40 q=254
+  mckp         codes+il f=2.0   bits=1.238 acc=94.40 q=254
+  value table codes: 128 probes, 433s
+  mckp         codes    f=0.25  bits=0.243 acc=93.01 q=128
+  rank         codes    f=0.25  bits=0.232 acc=91.61 q=128
+  mckp         codes    f=0.5   bits=0.457 acc=93.20 q=128
+  rank         codes    f=0.5   bits=0.338 acc=91.69 q=128
+  mckp         codes    f=1.0   bits=0.999 acc=93.19 q=128
+[2026-12-18 19:52:21] pushed (running)
+  mckp_refine  codes    f=1.0   bits=0.985 acc=93.67 q=228
+  mckp_refine_guard codes    f=1.0   bits=0.985 acc=93.67 q=228
+  rank         codes    f=1.0   bits=0.549 acc=91.67 q=128
+  mckp         codes    f=1.5   bits=1.051 acc=93.28 q=128
+  rank         codes    f=1.5   bits=0.549 acc=91.67 q=128
+  mckp         codes    f=2.0   bits=1.051 acc=93.28 q=128
+  rank         codes    f=2.0   bits=0.549 acc=91.67 q=128
+[study resnet18 burst0.30_hsiao_keep:3e-3 seed=2] done in 588s
+[study resnet18 burst0.60_hsiao_keep:3e-3 seed=0] start
+  uniform[none] -        f=None  bits=0.000 acc=84.12 q=0
+  uniform[parity] -        f=None  bits=0.125 acc=84.12 q=0
+  uniform[secded] -        f=None  bits=1.000 acc=89.22 q=0
+  uniform[secded_il4] -        f=None  bits=1.000 acc=94.08 q=0
+  uniform[dected] -        f=None  bits=1.875 acc=92.78 q=0
+  uniform[dected_il4] -        f=None  bits=1.875 acc=94.99 q=0
+  value table codes+il: 254 probes, 272s
+  mckp         codes+il f=0.25  bits=0.237 acc=94.64 q=254
+  mckp         codes+il f=0.5   bits=0.488 acc=94.73 q=254
+  mckp         codes+il f=1.0   bits=0.911 acc=94.78 q=254
+  mckp_refine  codes+il f=1.0   bits=0.752 acc=94.85 q=354
+  mckp_refine_guard codes+il f=1.0   bits=0.752 acc=94.85 q=354
+  mckp         codes+il f=1.5   bits=1.492 acc=94.79 q=254
+  mckp         codes+il f=2.0   bits=1.492 acc=94.79 q=254
+  value table codes: 128 probes, 482s
+  mckp         codes    f=0.25  bits=0.248 acc=92.14 q=128
+  rank         codes    f=0.25  bits=0.247 acc=88.33 q=128
+  mckp         codes    f=0.5   bits=0.420 acc=92.41 q=128
+  rank         codes    f=0.5   bits=0.459 acc=88.35 q=128
+  mckp         codes    f=1.0   bits=0.830 acc=92.51 q=128
+  mckp_refine  codes    f=1.0   bits=0.663 acc=92.63 q=228
+  mckp_refine_guard codes    f=1.0   bits=0.663 acc=92.63 q=228
+  rank         codes    f=1.0   bits=0.459 acc=88.35 q=128
+  mckp         codes    f=1.5   bits=1.226 acc=92.50 q=128
+  rank         codes    f=1.5   bits=0.459 acc=88.35 q=128
+  mckp         codes    f=2.0   bits=1.226 acc=92.50 q=128
+  rank         codes    f=2.0   bits=0.459 acc=88.35 q=128
+[study resnet18 burst0.60_hsiao_keep:3e-3 seed=0] done in 630s
+[study resnet18 burst0.60_hsiao_keep:3e-3 seed=1] start
+  uniform[none] -        f=None  bits=0.000 acc=84.12 q=0
+  uniform[parity] -        f=None  bits=0.125 acc=84.12 q=0
+  uniform[secded] -        f=None  bits=1.000 acc=89.22 q=0
+  uniform[secded_il4] -        f=None  bits=1.000 acc=94.08 q=0
+  uniform[dected] -        f=None  bits=1.875 acc=92.78 q=0
+  uniform[dected_il4] -        f=None  bits=1.875 acc=94.99 q=0
+  value table codes+il: 254 probes, 232s
+  mckp         codes+il f=0.25  bits=0.247 acc=94.70 q=254
+fatal: unable to access 'https://github.com/yazanjer/paper-eccmarl-tbd-abdallah.git/': Failed to connect to github.com port 443 after 23 ms: Connection refused
+[2026-12-18 20:07:21] push failed (running)
+  mckp         codes+il f=0.5   bits=0.465 acc=94.83 q=254
+  mckp         codes+il f=1.0   bits=0.980 acc=94.84 q=254
+  mckp_refine  codes+il f=1.0   bits=0.937 acc=94.92 q=354
+  mckp_refine_guard codes+il f=1.0   bits=0.937 acc=94.92 q=354
+  mckp         codes+il f=1.5   bits=1.191 acc=94.83 q=254
+  mckp         codes+il f=2.0   bits=1.191 acc=94.83 q=254
+  value table codes: 128 probes, 433s
+  mckp         codes    f=0.25  bits=0.232 acc=92.22 q=128
+  rank         codes    f=0.25  bits=0.242 acc=88.74 q=128
+  mckp         codes    f=0.5   bits=0.493 acc=92.43 q=128
+  rank         codes    f=0.5   bits=0.453 acc=88.75 q=128
+  mckp         codes    f=1.0   bits=0.909 acc=92.49 q=128
+  mckp_refine  codes    f=1.0   bits=0.910 acc=92.62 q=228
+  mckp_refine_guard codes    f=1.0   bits=0.910 acc=92.62 q=228
+  rank         codes    f=1.0   bits=0.929 acc=88.76 q=128
+  mckp         codes    f=1.5   bits=1.305 acc=92.51 q=128
+  rank         codes    f=1.5   bits=0.929 acc=88.76 q=128
+  mckp         codes    f=2.0   bits=1.305 acc=92.51 q=128
+  rank         codes    f=2.0   bits=0.929 acc=88.76 q=128
+[study resnet18 burst0.60_hsiao_keep:3e-3 seed=1] done in 593s
+[study resnet18 burst0.60_hsiao_keep:3e-3 seed=2] start
+  uniform[none] -        f=None  bits=0.000 acc=84.12 q=0
+  uniform[parity] -        f=None  bits=0.125 acc=84.12 q=0
+  uniform[secded] -        f=None  bits=1.000 acc=89.22 q=0
+  uniform[secded_il4] -        f=None  bits=1.000 acc=94.08 q=0
+  uniform[dected] -        f=None  bits=1.875 acc=92.78 q=0
+  uniform[dected_il4] -        f=None  bits=1.875 acc=94.99 q=0
+  value table codes+il: 254 probes, 232s
+  mckp         codes+il f=0.25  bits=0.239 acc=94.68 q=254
+  mckp         codes+il f=0.5   bits=0.403 acc=94.76 q=254
+  mckp         codes+il f=1.0   bits=0.999 acc=94.76 q=254
+  mckp_refine  codes+il f=1.0   bits=0.849 acc=94.82 q=354
+  mckp_refine_guard codes+il f=1.0   bits=0.849 acc=94.82 q=354
+  mckp         codes+il f=1.5   bits=1.407 acc=94.75 q=254
+  mckp         codes+il f=2.0   bits=1.407 acc=94.75 q=254
+  value table codes: 128 probes, 432s
+  mckp         codes    f=0.25  bits=0.213 acc=92.30 q=128
+  rank         codes    f=0.25  bits=0.090 acc=88.40 q=128
+  mckp         codes    f=0.5   bits=0.464 acc=92.51 q=128
+  rank         codes    f=0.5   bits=0.302 acc=88.38 q=128
+  mckp         codes    f=1.0   bits=0.860 acc=92.50 q=128
+[2026-12-18 20:22:23] pushed (running)
+  mckp_refine  codes    f=1.0   bits=0.523 acc=92.64 q=228
+  mckp_refine_guard codes    f=1.0   bits=0.523 acc=92.64 q=228
+  rank         codes    f=1.0   bits=0.302 acc=88.38 q=128
+  mckp         codes    f=1.5   bits=1.071 acc=92.51 q=128
+  rank         codes    f=1.5   bits=0.302 acc=88.38 q=128
+  mckp         codes    f=2.0   bits=1.071 acc=92.51 q=128
+  rank         codes    f=2.0   bits=0.302 acc=88.38 q=128
+[study resnet18 burst0.60_hsiao_keep:3e-3 seed=2] done in 577s
+total 10452s
+[2026-12-18 20:22:53] pushed (after study rc=0)
