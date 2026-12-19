@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article below."
+title: "Which Code Where? Per-Layer Error-Correcting-Code Allocation for Quantized Neural Network Weight Memories Under Measured Multi-Bit Upsets"
+type: software
+license: MIT
+authors:
+  - family-names: Al-Obaidi
+    given-names: Abdullah Thair
+    orcid: "https://orcid.org/0000-0002-9971-5895"
+  - family-names: Singh
+    given-names: Mandeep Jit
+  - family-names: Ibrahim
+    given-names: Mohd Faisal
+  - family-names: Abboud
+    given-names: Ali J.
+  - family-names: Aljeroudi
+    given-names: Yazan
+    orcid: "https://orcid.org/0000-0002-4894-6001"
+version: "1.0.0"
+date-released: "2026-12-19"
+doi: "10.5281/zenodo.24759491"
+repository-code: "https://github.com/AbdullahThair87/which-code-where"
